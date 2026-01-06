@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { mdiArrowLeft, mdiArrowRight, mdiChevronDown, mdiChevronUp } from '@mdi/js';
+import { mdiArrowLeft, mdiArrowRight, mdiChevronDown, mdiChevronUp, mdiMagnify } from '@mdi/js';
 import { computedWithControl, onKeyStroke, useElementSize, useResizeObserver } from '@vueuse/core';
 import Button from 'openvue/button';
 import { computed, ref } from 'vue';
@@ -7,7 +7,7 @@ import { useI18n } from 'vue-i18n';
 import SvgIcon from '@/components/icons/MdiIcon.vue';
 import BookDialog from '@/components/inputs/BookDialog.vue';
 import ChapterDialog from '@/components/inputs/ChapterDialog.vue';
-import SettingsDialog from '@/components/inputs/SettingsDialog.vue';
+import SettingsDialog from '@/components/containment/SettingsDialog.vue';
 import TranslationDialog from '@/components/inputs/TranslationDialog.vue';
 import { getTargetChapter, type TargetChapter } from '@/logic/util/BibleUtils';
 import { useOnMobile } from '@/logic/util/MobileDetection';
@@ -16,6 +16,8 @@ import type { Chapter } from '@/types/bible/chapter';
 import type { Translation } from '@/types/bible/translation';
 import type { TranslationList } from '@/types/bible/translationList';
 import MoreActions from './MoreActions.vue';
+import MdiIconInline from '../icons/MdiIconInline.vue';
+import SearchDialog from '../containment/SearchDialog.vue';
 
 // General variables
 
@@ -214,6 +216,7 @@ onKeyStroke('ArrowLeft', navigatePrevious);
         >
             <div class="w-full flex flex-row-reverse justify-between items-center">
                 <MoreActions />
+                <SearchDialog />
                 <SettingsDialog />
             </div>
             <div class="grid grid-flow-row grid-cols-1 md:grid-cols-3 gap-2 w-full">

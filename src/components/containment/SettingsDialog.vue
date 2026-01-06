@@ -8,8 +8,8 @@ import { useI18n } from 'vue-i18n';
 import MdiIcon from '@/components/icons/MdiIcon.vue';
 import ThemeSwitcher from '@/components/inputs/ThemeSwitcher.vue';
 import { useOnMobile } from '@/logic/util/MobileDetection';
-import LocaleSwitcher from './LocaleSwitcher.vue';
-import SaveSettingsSwitch from './SaveSettingsSwitch.vue';
+import LocaleSwitcher from '@/components/inputs/LocaleSwitcher.vue';
+import SaveSettingsSwitch from '@/components/inputs/SaveSettingsSwitch.vue';
 
 const props = defineProps<{
     showLabel?: boolean;
