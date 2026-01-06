@@ -4,10 +4,10 @@ import { computedWithControl, onKeyStroke, useElementSize, useResizeObserver } f
 import Button from 'openvue/button';
 import { computed, ref } from 'vue';
 import { useI18n } from 'vue-i18n';
+import SettingsDialog from '@/components/containment/SettingsDialog.vue';
 import SvgIcon from '@/components/icons/MdiIcon.vue';
 import BookDialog from '@/components/inputs/BookDialog.vue';
 import ChapterDialog from '@/components/inputs/ChapterDialog.vue';
-import SettingsDialog from '@/components/inputs/SettingsDialog.vue';
 import TranslationDialog from '@/components/inputs/TranslationDialog.vue';
 import { getTargetChapter, type TargetChapter } from '@/logic/util/BibleUtils';
 import { useOnMobile } from '@/logic/util/MobileDetection';
@@ -15,6 +15,7 @@ import type { Book } from '@/types/bible/book';
 import type { Chapter } from '@/types/bible/chapter';
 import type { Translation } from '@/types/bible/translation';
 import type { TranslationList } from '@/types/bible/translationList';
+import SearchDialog from '../containment/SearchDialog.vue';
 import MoreActions from './MoreActions.vue';
 
 // General variables
@@ -214,6 +215,7 @@ onKeyStroke('ArrowLeft', navigatePrevious);
         >
             <div class="w-full flex flex-row-reverse justify-between items-center">
                 <MoreActions />
+                <SearchDialog />
                 <SettingsDialog />
             </div>
             <div class="grid grid-flow-row grid-cols-1 md:grid-cols-3 gap-2 w-full">

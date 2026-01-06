@@ -19,7 +19,8 @@
         "more_actions": "Weitere Aktionen",
         "fullscreen_enter": "Vollbild",
         "fullscreen_exit": "Vollbild verlassen",
-        "print_chapter": "Kapitel drucken"
+        "print_chapter": "Kapitel drucken",
+        "search": "Suche"
     },
     "bible": {
         "chapter": "Kapitel",
