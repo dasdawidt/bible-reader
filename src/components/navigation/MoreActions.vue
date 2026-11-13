@@ -1,10 +1,10 @@
 <script setup lang="ts">
 import { mdiDotsVertical, mdiFullscreen, mdiFullscreenExit, mdiPrinter } from '@mdi/js';
 import { useFullscreen } from '@vueuse/core';
-import Button from 'primevue/button';
-import Dialog from 'primevue/dialog';
-import Menu from 'primevue/menu';
-import type { MenuItem } from 'primevue/menuitem';
+import Button from 'openvue/button';
+import Dialog from 'openvue/dialog';
+import Menu from 'openvue/menu';
+import type { MenuItem } from 'openvue/menuitem';
 import { computed, ref } from 'vue';
 import SvgIcon from '@/components/icons/MdiIcon.vue';
 import { useOnMobile } from '@/logic/util/MobileDetection';
@@ -69,7 +69,7 @@ function selectCommand(originalEvent: Event, item: MenuItem) {
                     <div
                         role="button"
                         tabindex="0"
-                        class="p-menuitem-link flex flex-row gap-4 border-0 bg-transparent"
+                        class="flex flex-row gap-4 border-0 bg-transparent"
                         @click="(e) => selectCommand(e, item)"
                         @keydown.enter="(e) => selectCommand(e, item)"
                     >

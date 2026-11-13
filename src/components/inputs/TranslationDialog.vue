@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import { mdiCheckDecagram } from '@mdi/js';
-import Button from 'primevue/button';
-import Dialog from 'primevue/dialog';
-import Listbox from 'primevue/listbox';
+import Button from 'openvue/button';
+import Dialog from 'openvue/dialog';
+import Listbox from 'openvue/listbox';
 import { ref } from 'vue';
 import { useI18n } from 'vue-i18n';
 import { useOnMobile } from '@/logic/util/MobileDetection';
@@ -81,7 +81,10 @@ const visible = ref(false);
                 @change="visible = false"
             >
                 <template #option="{ option }">
-                    <div class="flex items-center" :ref="(el) => options.set(option.number, el as HTMLDivElement)">
+                    <div
+                        class="flex items-center w-full"
+                        :ref="(el) => options.set(option.number, el as HTMLDivElement)"
+                    >
                         <span class="w-16 shrink-0 opacity-40 overflow-hidden text-ellipsis font-medium">
                             {{ option.id?.toUpperCase() }}
                         </span>

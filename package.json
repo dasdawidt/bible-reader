@@ -14,24 +14,26 @@
     },
     "dependencies": {
         "@mdi/js": "^7.4.47",
+        "@openvue/themes": "^1.2.0",
         "@tailwindcss/vite": "^4.3.5",
-        "@vueuse/core": "^15.0.0",
-        "@vueuse/router": "^15.0.0",
-        "primevue": "^3.53.1",
+        "@vueuse/core": "^15.1.0",
+        "@vueuse/router": "^15.1.0",
+        "openvue": "^1.2.0",
         "tailwindcss": "^4.3.5",
-        "vue": "^3.5.45",
-        "vue-i18n": "^11.4.18",
+        "tailwindcss-primeui": "^0.6.1",
+        "vue": "^3.5.46",
+        "vue-i18n": "^11.4.24",
         "vue-query": "^1.26.0",
-        "vue-router": "^5.5.0"
+        "vue-router": "^5.6.0"
     },
     "devDependencies": {
-        "@biomejs/biome": "^2.6.6",
-        "@types/node": "^24.19.2",
-        "@vitejs/plugin-vue": "^6.0.10",
+        "@biomejs/biome": "^2.6.9",
+        "@types/node": "^24.19.4",
+        "@vitejs/plugin-vue": "^6.0.11",
         "@vue/tsconfig": "^0.9.1",
         "typescript": "^6.0.3",
-        "vite": "^8.3.7",
-        "vitest": "^5.1.0",
+        "vite": "^8.4.0",
+        "vitest": "^5.1.2",
         "vue-tsc": "^3.3.14"
     },
     "engines": {
