@@ -17,14 +17,14 @@ const createdByHtml = computed(() =>
 <template>
     <footer
         class="flex flex-row flex-wrap mx-auto justify-center items-center w-full opacity-25 gap-1 py-2 text-xs text-center"
-        style="color: var(--text-color)"
+        style="color: var(--text-color);"
     >
         <span v-html="createdByHtml"></span>
         <span>
             {{ $t('legal.cookie_policy') }}
             <a
                 href="https://www.dasdawidt.com/imprint"
-                style="color: var(--text-color)"
+                style="color: var(--text-color);"
                 target="_blank"
                 class="underline underline-offset-4 hover:opacity-50 transition-opacity ease-in-out"
             >
