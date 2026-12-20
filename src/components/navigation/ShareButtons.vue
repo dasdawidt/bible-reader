@@ -22,7 +22,7 @@ const hideUnselected = defineModel<boolean>('hideUnselected', {
 
 const { copy: copyToClipboard } = useClipboard({ legacy: true });
 const { add: pushToast } = useToast();
-const { share: pushShare } = useShare();
+const { share: pushShare, isSupported: isShareSupported } = useShare();
 
 // Share
 
@@ -97,7 +97,7 @@ onKeyStroke(
             v-if="visible"
             class="flex flex-row w-fit rounded-full p-2 gap-2 shadow-md transition-all backdrop-blur-xs bg-green-500/5 border border-green-500/5"
         >
-            <Button rounded text @click="shareNow">
+            <Button v-if="isShareSupported" rounded text @click="shareNow">
                 <template #icon>
                     <SvgIcon :icon="mdiShare" />
                 </template>
