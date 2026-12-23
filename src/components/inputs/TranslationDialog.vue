@@ -1,14 +1,14 @@
 <script setup lang="ts">
 import { mdiCheckDecagram } from '@mdi/js';
-import Button from 'primevue/button';
-import Dialog from 'primevue/dialog';
-import Listbox from 'primevue/listbox';
+import Button from 'openvue/button';
+import Dialog from 'openvue/dialog';
+import Listbox from 'openvue/listbox';
 import { ref } from 'vue';
 import { useI18n } from 'vue-i18n';
+import { LISTBOX_SCROLL_HEIGHT } from '@/constants';
 import { useOnMobile } from '@/logic/util/MobileDetection';
 import type { Translation } from '@/types/bible/translation';
 import type { TranslationList } from '@/types/bible/translationList';
-import ScrollContainer from '../containment/ScrollContainer.vue';
 import MdiIconInline from '../icons/MdiIconInline.vue';
 import DialogSelectButton from './DialogSelectButton.vue';
 
@@ -69,37 +69,36 @@ const visible = ref(false);
         class="w-full max-w-container"
         @show="scrollToSelection"
     >
-        <ScrollContainer class="max-h-bottom-sheet" pt:content:class="py-6">
-            <Listbox
-                v-model="translation"
-                :options="translations"
-                option-group-label="name"
-                option-group-children="translations"
-                option-label="name"
-                class="w-full h-min"
-                pt:item-group:class="bg-transparent"
-                @change="visible = false"
-            >
-                <template #option="{ option }">
-                    <div class="flex items-center" :ref="(el) => options.set(option.number, el as HTMLDivElement)">
-                        <span class="w-16 shrink-0 opacity-40 overflow-hidden text-ellipsis font-medium">
-                            {{ option.id?.toUpperCase() }}
-                        </span>
-                        <span class="grow">{{ option.name }}</span>
-                        <MdiIconInline
-                            v-if="HIGHLIGHTED_TRANSLATION_IDS.includes(option.id)"
-                            class="*:opacity-40"
-                            :icon="mdiCheckDecagram"
-                        />
-                    </div>
-                </template>
-                <template #optiongroup="{ option }">
-                    <div class="flex items-center">
-                        <div>{{ t(`locales.${option.id}`) }}</div>
-                    </div>
-                </template>
-            </Listbox>
-        </ScrollContainer>
+        <Listbox
+            v-model="translation"
+            :options="translations"
+            :scroll-height="LISTBOX_SCROLL_HEIGHT"
+            option-group-label="name"
+            option-group-children="translations"
+            option-label="name"
+            class="w-full h-min"
+            pt:item-group:class="bg-transparent"
+            @change="visible = false"
+        >
+            <template #option="{ option }">
+                <div class="flex items-center w-full" :ref="(el) => options.set(option.number, el as HTMLDivElement)">
+                    <span class="w-16 shrink-0 opacity-40 overflow-hidden text-ellipsis font-medium">
+                        {{ option.id?.toUpperCase() }}
+                    </span>
+                    <span class="grow">{{ option.name }}</span>
+                    <MdiIconInline
+                        v-if="HIGHLIGHTED_TRANSLATION_IDS.includes(option.id)"
+                        class="*:opacity-40"
+                        :icon="mdiCheckDecagram"
+                    />
+                </div>
+            </template>
+            <template #optiongroup="{ option }">
+                <div class="flex items-center">
+                    <div>{{ t(`locales.${option.id}`) }}</div>
+                </div>
+            </template>
+        </Listbox>
         <template #footer>
             <Button :label="t('prompts.cancel')" @click="visible = false" severity="secondary" text class="w-full" />
         </template>

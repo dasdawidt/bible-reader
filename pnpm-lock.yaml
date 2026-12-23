@@ -5,7 +5,7 @@ settings:
   excludeLinksFromLockfile: false
 
 overrides:
-  typescript: npm:typescript-native-bridge@v6.0.3-bridge.23.tsgo.7.0.2
+  typescript: npm:typescript-native-bridge@v6.0.3-tsgo.7.1.2.bridge.2
 
 importers:
 
@@ -14,55 +14,64 @@ importers:
       '@mdi/js':
         specifier: ^7.4.47
         version: 7.4.47
+      '@openvue/themes':
+        specifier: ^1.2.0
+        version: 1.2.0
       '@tailwindcss/vite':
         specifier: ^4.3.5
-        version: 4.3.5(vite@8.4.4(@types/node@24.19.5)(esbuild@0.27.3)(jiti@2.7.0)(sass@1.98.0)(yaml@2.9.0))
+        version: 4.3.5(vite@8.4.5(@types/node@24.19.5)(esbuild@0.27.3)(jiti@2.7.0)(sass@1.98.0)(yaml@2.9.0))
       '@vueuse/core':
         specifier: ^15.1.0
-        version: 15.1.0(vue@3.5.48(typescript-native-bridge@6.0.3-bridge.23.tsgo.7.0.2))
+        version: 15.1.0(vue@3.5.48(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2))
       '@vueuse/router':
         specifier: ^15.1.0
-        version: 15.1.0(vue-router@5.7.5(@vue/compiler-sfc@3.5.48)(esbuild@0.27.3)(rolldown@1.5.1)(vite@8.4.4(@types/node@24.19.5)(esbuild@0.27.3)(jiti@2.7.0)(sass@1.98.0)(yaml@2.9.0))(vue@3.5.48(typescript-native-bridge@6.0.3-bridge.23.tsgo.7.0.2)))(vue@3.5.48(typescript-native-bridge@6.0.3-bridge.23.tsgo.7.0.2))
-      primevue:
-        specifier: ^3.53.1
-        version: 3.53.1(vue@3.5.48(typescript-native-bridge@6.0.3-bridge.23.tsgo.7.0.2))
+        version: 15.1.0(vue-router@5.7.6(@vue/compiler-sfc@3.5.48)(esbuild@0.27.3)(rolldown@1.5.1)(vite@8.4.5(@types/node@24.19.5)(esbuild@0.27.3)(jiti@2.7.0)(sass@1.98.0)(yaml@2.9.0))(vue@3.5.48(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2)))(vue@3.5.48(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2))
+      openvue:
+        specifier: ^1.2.0
+        version: 1.2.0(vue@3.5.48(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2))
       tailwindcss:
         specifier: ^4.3.5
         version: 4.3.5
+      tailwindcss-primeui:
+        specifier: ^0.6.1
+        version: 0.6.1(tailwindcss@4.3.5)
       vue:
-        specifier: ^3.5.48
-        version: 3.5.48(typescript-native-bridge@6.0.3-bridge.23.tsgo.7.0.2)
+        specifier: ^3.5.46
+        version: 3.5.48(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2)
       vue-i18n:
-        specifier: ^11.5.2
-        version: 11.5.2(vue@3.5.48(typescript-native-bridge@6.0.3-bridge.23.tsgo.7.0.2))
+        specifier: ^11.5.3
+        version: 11.5.3(vue@3.5.48(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2))
+      vue-query:
+        specifier: ^1.26.0
+        version: 1.26.0(react@18.2.0)(vue@3.5.48(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2))
       vue-router:
-        specifier: ^5.7.5
-        version: 5.7.5(@vue/compiler-sfc@3.5.48)(esbuild@0.27.3)(rolldown@1.5.1)(vite@8.4.4(@types/node@24.19.5)(esbuild@0.27.3)(jiti@2.7.0)(sass@1.98.0)(yaml@2.9.0))(vue@3.5.48(typescript-native-bridge@6.0.3-bridge.23.tsgo.7.0.2))
+        specifier: ^5.7.6
+        version: 5.7.6(@vue/compiler-sfc@3.5.48)(esbuild@0.27.3)(rolldown@1.5.1)(vite@8.4.5(@types/node@24.19.5)(esbuild@0.27.3)(jiti@2.7.0)(sass@1.98.0)(yaml@2.9.0))(vue@3.5.48(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2))
     devDependencies:
       '@biomejs/biome':
-        specifier: ^2.6.11
-        version: 2.6.11
+        specifier: ^2.6.12
+        version: 2.6.12
       '@types/node':
-        specifier: ^24.19.5
+        specifier: ^24.19.4
         version: 24.19.5
       '@vitejs/plugin-vue':
-        specifier: ^6.1.2
-        version: 6.1.2(vite@8.4.4(@types/node@24.19.5)(esbuild@0.27.3)(jiti@2.7.0)(sass@1.98.0)(yaml@2.9.0))(vue@3.5.48(typescript-native-bridge@6.0.3-bridge.23.tsgo.7.0.2))
+        specifier: ^6.0.11
+        version: 6.1.2(vite@8.4.5(@types/node@24.19.5)(esbuild@0.27.3)(jiti@2.7.0)(sass@1.98.0)(yaml@2.9.0))(vue@3.5.48(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2))
       '@vue/tsconfig':
         specifier: ^0.9.1
-        version: 0.9.1(typescript-native-bridge@6.0.3-bridge.23.tsgo.7.0.2)(vue@3.5.48(typescript-native-bridge@6.0.3-bridge.23.tsgo.7.0.2))
+        version: 0.9.1(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2)(vue@3.5.48(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2))
       typescript:
-        specifier: npm:typescript-native-bridge@v6.0.3-bridge.23.tsgo.7.0.2
-        version: typescript-native-bridge@6.0.3-bridge.23.tsgo.7.0.2
+        specifier: npm:typescript-native-bridge@v6.0.3-tsgo.7.1.2.bridge.2
+        version: typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2
       vite:
-        specifier: ^8.4.4
-        version: 8.4.4(@types/node@24.19.5)(esbuild@0.27.3)(jiti@2.7.0)(sass@1.98.0)(yaml@2.9.0)
+        specifier: ^8.4.5
+        version: 8.4.5(@types/node@24.19.5)(esbuild@0.27.3)(jiti@2.7.0)(sass@1.98.0)(yaml@2.9.0)
       vitest:
         specifier: ^5.1.2
-        version: 5.1.2(@types/node@24.19.5)(vite@8.4.4(@types/node@24.19.5)(esbuild@0.27.3)(jiti@2.7.0)(sass@1.98.0)(yaml@2.9.0))
+        version: 5.1.2(@types/node@24.19.5)(vite@8.4.5(@types/node@24.19.5)(esbuild@0.27.3)(jiti@2.7.0)(sass@1.98.0)(yaml@2.9.0))
       vue-tsc:
-        specifier: ^3.4.3
-        version: 3.4.3(typescript-native-bridge@6.0.3-bridge.23.tsgo.7.0.2)
+        specifier: ^3.4.4
+        version: 3.4.4(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2)
 
 packages:
 
@@ -92,6 +101,10 @@ packages:
     engines: {node: ^22.18.0 || >=24.11.0}
     hasBin: true
 
+  '@babel/runtime@7.28.6':
+    resolution: {integrity: sha512-05WQkdpL9COIMz4LjTxGpPNCdlpyimKppYNoJ5Di5EUObifl8t4tuLuUBBZEpoLYOmfvIWrsp9fCl0HoPRVTdA==}
+    engines: {node: '>=6.9.0'}
+
   '@babel/types@7.29.20':
     resolution: {integrity: sha512-Ba/6lOf3owPUZdMZL2e28M8VRCJ9MTC8Kni0sIdTAneihvp+frPRIuVDBMktmpx2Wpk74ZH7OYQ+SZq+KN58Kg==}
     engines: {node: '>=6.9.0'}
@@ -100,71 +113,71 @@ packages:
     resolution: {integrity: sha512-c+xgSWboV2pdwXP67BUWDVRHi2BO5Q3KwxyFVs7taVTY+fsK47/L51ZXQoV9rozHJDNHvJ4v4WEsI/IlxV2l2A==}
     engines: {node: ^22.18.0 || >=24.11.0}
 
-  '@biomejs/biome@2.6.11':
-    resolution: {integrity: sha512-wq+B0OXvf8+cCQZmkkxA86PGQnzoDnfi5H3fKGMxVSR01eM9ujMHddkTbxGjt1uiUey/H7R6+7NJo7Z6HMY3uA==}
+  '@biomejs/biome@2.6.12':
+    resolution: {integrity: sha512-gOBoblH1yDwGDBlg0uk8lc+Gwynfcj38FzUljRRR+6bG8m+ehK+FjRf3NbrcwRR90v3/4lBs09/Whmfzx+viRA==}
     engines: {node: '>=14.21.3'}
     hasBin: true
 
-  '@biomejs/cli-android-arm64@2.6.11':
-    resolution: {integrity: sha512-Mp37LwQa5Hsx3IllHPxMyLniQVJPeFHkQwdBcALlVdZwvuyCNEnHp/fo+Lr1rngQX61FAvnOPUilGdVvYiOWRg==}
+  '@biomejs/cli-android-arm64@2.6.12':
+    resolution: {integrity: sha512-IomsLUHUkuYpYpouD7AYqECfCM46xsyXemo7xjkd5C+zlcSJvjIPPa0wzzGfTfmCBUiC+rKuW9sXYn0Vfk8tpw==}
     engines: {node: '>=14.21.3'}
     cpu: [arm64]
     os: [android]
 
-  '@biomejs/cli-android-x64@2.6.11':
-    resolution: {integrity: sha512-pNHE2s9meCYIwWKnr0fHFk8ulX9VnViLSaU9xNORk/X9v1ix5EUm70OVok835gUpHQzsWpitRaq5+mul4J1Yew==}
+  '@biomejs/cli-android-x64@2.6.12':
+    resolution: {integrity: sha512-z28SizvS6u+HPCfK/S+3nTGYFyOiGxIopQfJpEJ3aoVqeGNxeFr5pT1lW7BVVMtLNa0z7ksjcee+n75V/rvg+A==}
     engines: {node: '>=14.21.3'}
     cpu: [x64]
     os: [android]
 
-  '@biomejs/cli-darwin-arm64@2.6.11':
-    resolution: {integrity: sha512-KV5LzZDTg3ti8L8nWimjpZpPqBLAnJAH5bRJoBJV7NxIsXWqO1c9/eyI69xNwykuyquo1s/7I/6AY1FjY/BiuQ==}
+  '@biomejs/cli-darwin-arm64@2.6.12':
+    resolution: {integrity: sha512-vr6zQkC+ZFPbKWaoO4PKNPy/mW/zRT+OoEj4GiZhWuRQqZKECen+VY9RVeWYl6gTkiuOIQFsrjOA1M9jtimF9A==}
     engines: {node: '>=14.21.3'}
     cpu: [arm64]
     os: [darwin]
 
-  '@biomejs/cli-darwin-x64@2.6.11':
-    resolution: {integrity: sha512-Q0WT/oGzn8DOHqdR+mVwkoiFUSHJRYdArczwmJI8Jlegb3wKXGUBUyhggCsIrAaTEGwCd58K5lKiuWJPicyHEw==}
+  '@biomejs/cli-darwin-x64@2.6.12':
+    resolution: {integrity: sha512-+BJVm/dCeYKnWnlsnM1NKt1Gaix31R3NN9BP9T9gTIxJe81nLmeqmtRoaD2EVdcUzmf24y5HltNxStKZA+KUGQ==}
     engines: {node: '>=14.21.3'}
     cpu: [x64]
     os: [darwin]
 
-  '@biomejs/cli-linux-arm64-musl@2.6.11':
-    resolution: {integrity: sha512-baKZkRaI7Rpg/5MD4lUtN9hHWA7Zyt76c87Tz8MdYzf4xCmfKMXMD6N0yeMUIbbP90CuRArveB9FhfUFJMV5Ag==}
+  '@biomejs/cli-linux-arm64-musl@2.6.12':
+    resolution: {integrity: sha512-Bb+f8G090Id/nwU0JZ5wim/B5yvc8WneKrvKuSkHhBjohMhPPLB470HkcZFXMVUHo9+wDafyCwA7JdARsNTkqQ==}
     engines: {node: '>=14.21.3'}
     cpu: [arm64]
     os: [linux]
     libc: [musl]
 
-  '@biomejs/cli-linux-arm64@2.6.11':
-    resolution: {integrity: sha512-0h0khHq1AE5tKHYcDxAE215LAv81pb6ZIvvep6/lzt8oQQIW7VBJ0zdE+JtWUCvEQat+KlOewpdZ+zOgtGMojg==}
+  '@biomejs/cli-linux-arm64@2.6.12':
+    resolution: {integrity: sha512-svID4XcOK/+/UHp6g0zdxoomMs2lNKFBVq3/92w95FGUV3AWfcA6Oi/Rl8pqT6h0kUPFqlZTtd/oSlyXQIuIBQ==}
     engines: {node: '>=14.21.3'}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
-  '@biomejs/cli-linux-x64-musl@2.6.11':
-    resolution: {integrity: sha512-bSmJtJWHhdKKpw8sxhPZgHLOeLlcAtC6uXsfUQ+8qLxHwE3zTHYBG766JAvMMkc+MxEa6I5wt9tT2oCWmHUbtA==}
+  '@biomejs/cli-linux-x64-musl@2.6.12':
+    resolution: {integrity: sha512-VJfiN8dhl4X3OIqFPEArb4mDpZIkXZIQ87QuldjNgECPm7qJBYTpWxzGKHK+e5dTEYf7VxMgObzASAUZiQK2DA==}
     engines: {node: '>=14.21.3'}
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
-  '@biomejs/cli-linux-x64@2.6.11':
-    resolution: {integrity: sha512-iibg22h3K7L8/QyoKbw+aVR3t4Is/k/n0Ak2Bu+kxqlVhKvhrk10DZkvyAP6xxN7XJXtJi0fG2KPgG8bmsVwmw==}
+  '@biomejs/cli-linux-x64@2.6.12':
+    resolution: {integrity: sha512-EcrU1ZkYOeGu6lzA5SGqtb2VwJlU3oYg9s5e5X8stKwcPO6KnOT4pZnMAxq6T9iTUbOgT1v5TG2jLjKkM3dTAg==}
     engines: {node: '>=14.21.3'}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
-  '@biomejs/cli-win32-arm64@2.6.11':
-    resolution: {integrity: sha512-Ihg71B52msrK8ioEQFGtnlRl5h0UFqaJCyJ/sbfzm2WgKVyg9oLQjHvDkKIhy+2okRWhwpWxwi485PbhO5wh0g==}
+  '@biomejs/cli-win32-arm64@2.6.12':
+    resolution: {integrity: sha512-1vENcqyuHk6T7BhHofv5WwEjqJe4l2GFYEsSuWdLPqeliWMuS4/DLJ7tE759KlVukKcX9W1+u22Wngfr/7w5lQ==}
     engines: {node: '>=14.21.3'}
     cpu: [arm64]
     os: [win32]
 
-  '@biomejs/cli-win32-x64@2.6.11':
-    resolution: {integrity: sha512-437Nx3EftvyX0c6HwOPmtehmgjLR5sROsNEilp7sb+6rUmYPTjItsC6AG+Cuhp/xbgi0deMQ9+lyo1CKvxwHJQ==}
+  '@biomejs/cli-win32-x64@2.6.12':
+    resolution: {integrity: sha512-qhKrlRlhBo0gnkcWEgewBMBnq9Czv79vZvywR6PtVPO72KLdLF5pjsL+tOSSxXeCtHCCjObsEg+RLjF3L33sNw==}
     engines: {node: '>=14.21.3'}
     cpu: [x64]
     os: [win32]
@@ -325,20 +338,20 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@intlify/core-base@11.5.2':
-    resolution: {integrity: sha512-pUqQ1/7mge9QUinpKfBnucyQxblHyYiX8+5r5wZvqzmOycphD6cZyWS4olAwpq6ZFnHGojTII+ZqVs35hKD1YQ==}
+  '@intlify/core-base@11.5.3':
+    resolution: {integrity: sha512-xlTkSbe4+leUsiX6m5BpgfO3suzg+N+AukIpSfLYHA4cKm2Mzd/tZwHXC6xa+s04peL1j6zTNmymMmYXcKp9sQ==}
     engines: {node: '>= 22'}
 
-  '@intlify/devtools-types@11.5.2':
-    resolution: {integrity: sha512-PCtkkX9KTSXAf+Ef0G4RlnSvzMiqTKrBR8n6q768Jxh9NDOZ+IWmryqTYrV1m0urpZASvhXtvqhKaicJ7r+wFQ==}
+  '@intlify/devtools-types@11.5.3':
+    resolution: {integrity: sha512-QbQ/4mWHFmHy9qToMBk8dPKlDL9lzFATU4h63YnCenUrPy0Bu5xMxWJNyShq/zuvDvUZp4rzSqPJMDSzCHsE3Q==}
     engines: {node: '>= 22'}
 
-  '@intlify/message-compiler@11.5.2':
-    resolution: {integrity: sha512-WJqA3lrcPsBr4Jp4R/wX4WyrSkEvdlJPkRo79VR9Wvpq0y4bh2bcRRDoidHP2mPdZOc9d0fa4A6MMtxif9nIVA==}
+  '@intlify/message-compiler@11.5.3':
+    resolution: {integrity: sha512-atE/3oXG86d8VVZHeD/8X9mFH2uGxxQ8vqIXmTtVvK1ywrvcWzzlobOHO6cA8SoqBDbvp3d0buqjJk1Wk9d2jw==}
     engines: {node: '>= 22'}
 
-  '@intlify/shared@11.5.2':
-    resolution: {integrity: sha512-0j6RSCiZKHRX2x3ZOgisAsqPHt1SRpo83qSQcNpWB/F4Sl5qAj9GHzwmgV1/xFEgtmPziNxutHpsndK1ktL/gw==}
+  '@intlify/shared@11.5.3':
+    resolution: {integrity: sha512-SrbscWWaJmviEOh1jl9o3OruOPp8ywg5RlYOghN4bgliZuvNj88HFYFXgLPe3XcIU5C52fqFE86uAi8X6GwfIg==}
     engines: {node: '>= 22'}
 
   '@jridgewell/gen-mapping@0.3.13':
@@ -359,6 +372,34 @@ packages:
 
   '@mdi/js@7.4.47':
     resolution: {integrity: sha512-KPnNOtm5i2pMabqZxpUz7iQf+mfrYZyKCZ8QNz85czgEt7cuHcGorWfdzUMWYA0SD+a6Hn4FmJ+YhzzzjkTZrQ==}
+
+  '@openuxkit/styled@1.0.0':
+    resolution: {integrity: sha512-tXPv00g3qlhZJkDMMK2vxYFQldO5T6Y5HRISU+dfJ3/I1bV8JNx93N1aJb2SQN1xlrO/2UhsISDFYPTVMwXUFQ==}
+    engines: {node: '>=12.11.0'}
+
+  '@openuxkit/styles@1.1.0':
+    resolution: {integrity: sha512-DohE7jvtnTeapfFjqL0RmX63JmKfv1YbL4V2LFTruNXkdK+GfhtvkyUM/1pCrcmjWyflGfZhW5z8LJzUkzwLDQ==}
+
+  '@openuxkit/themes@1.2.0':
+    resolution: {integrity: sha512-fZ+5dfhnxc42fC5JANXxW/lHpdG9g9vGpPhWXmz8cAy9b8FQ7S/W3acBiDj6bdQIY+Af6jQZIlOlC1I86OFOvg==}
+
+  '@openuxkit/utils@1.0.1':
+    resolution: {integrity: sha512-AwHDW1UIQ9tBE/liNELlg3m3aGZSCKxL848XbgICbLV9UQ+Nv/uv+E0amQ8H/gyoOYTTNKF7qFhxtKZTlOub1A==}
+    engines: {node: '>=12.11.0'}
+
+  '@openvue/core@1.2.0':
+    resolution: {integrity: sha512-92e2dg55L0GuWhp2iY8PNutnqh+t4gVtOV4TM2qkHdeXfZQY1EOzIPFQs6v+QnoFkIIB3dlwyAF1VRfrQ7h7/A==}
+    engines: {node: '>=12.11.0'}
+    peerDependencies:
+      vue: ^3.5.0
+
+  '@openvue/icons@1.2.0':
+    resolution: {integrity: sha512-RS/nwxtGaJqKI9k6efPFv9mSEZPwQaEY2ZiXT9/1V1XgwqT0VVT4jg+d3Qct7AGUGS7FRm8ExvGHqEiPNzZkPA==}
+    engines: {node: '>=12.11.0'}
+
+  '@openvue/themes@1.2.0':
+    resolution: {integrity: sha512-VdwFD3u0VrvqXRXAqMCQXbDxCLvOn3Tn6+4zq5heP/IFbTVg+AOdOoa1PqcQNB+ZTJuwVZSWb8GHaRkp4MfZPg==}
+    engines: {node: '>=12.11.0'}
 
   '@oxc-project/types@0.163.0':
     resolution: {integrity: sha512-qhrnX/CaAe5hmDfzReWpZifJ7hJ7hfR4ChsDF355GjyoQAJjB2wXy5aFvJqpNCu1sEevUO45REl7JgtF1X+y8w==}
@@ -657,38 +698,38 @@ packages:
   '@types/web-bluetooth@0.0.22':
     resolution: {integrity: sha512-4O7kU0Ut0irZvFyk3EvgDrzFYBQI80Puhkb65I7eV6WTZX4iOo5zoDrEfjDBRB7x5Stz31csoHO4hAjSiRTALw==}
 
-  '@typescript-native-bridge/darwin-arm64@6.0.3-bridge.23.tsgo.7.0.2':
-    resolution: {integrity: sha512-pmYRq7oQ4NY2yQ7tNViQ+Ke74mwFfrNW62BULpveCT9eFea+hrQcpPjUsrNyG1OGVligwxEAG/x339wTHblcUw==}
+  '@typescript-native-bridge/darwin-arm64@6.0.3-tsgo.7.1.2.bridge.2':
+    resolution: {integrity: sha512-T/dlJRnEklyF/6Em9r9RmS0rrlU3GWvPwb1zCoJwLy3mZysNdCqPwPXlQokGzNP1vvcLRlTDCBtAgEmEWR5qmw==}
     cpu: [arm64]
     os: [darwin]
 
-  '@typescript-native-bridge/darwin-x64@6.0.3-bridge.23.tsgo.7.0.2':
-    resolution: {integrity: sha512-ranZ6K3gwrJzXcsCQq3Qfy18AyQ4bxANjef1QMcVD+Zl2OZiIN7sWRa1UTjhLmq6MzCtSqliKm9xpQByyF/9Cw==}
+  '@typescript-native-bridge/darwin-x64@6.0.3-tsgo.7.1.2.bridge.2':
+    resolution: {integrity: sha512-LPOdqqj4X3V479Pefz+HBmpV26lcIjJP7N4O+WRaFVcTmlyQtJGtTJ6H3UpHKQRt7UhBzmSu0OLWs3r+unvpIg==}
     cpu: [x64]
     os: [darwin]
 
-  '@typescript-native-bridge/linux-arm64@6.0.3-bridge.23.tsgo.7.0.2':
-    resolution: {integrity: sha512-jMkYNFHLeuO66dp4u0ZESeQDdvF+cfvitQdM9bW9+tE74GGASB6j3Mwwvc+BZEbe7x3gRfFBBMTCafMi6kJABQ==}
+  '@typescript-native-bridge/linux-arm64@6.0.3-tsgo.7.1.2.bridge.2':
+    resolution: {integrity: sha512-xH1sKqRxXJTliOuogRskh0YtC6oHmuXmkqVaxQ9RqBcYt4yjH3GdYu5XfeOmGnCvM4uHtWhBPqzU5nuB2lu9Dw==}
     cpu: [arm64]
     os: [linux]
 
-  '@typescript-native-bridge/linux-arm@6.0.3-bridge.23.tsgo.7.0.2':
-    resolution: {integrity: sha512-LceKUS4bfpbw4/mdyikt2W74J6H5CpXO7CW40NMVBl1umLFCA2E4F0rKSLoJVZp7KwAEkjQ+nzv3K5oCzeIMbA==}
+  '@typescript-native-bridge/linux-arm@6.0.3-tsgo.7.1.2.bridge.2':
+    resolution: {integrity: sha512-GwLAuz7XX2I1kgApdi0hxKnIS4jO6oHxhunzymo249bxDQGf6ADJcdlVmXSgjH2SipmPvQamDZb/gacbxSmltg==}
     cpu: [arm]
     os: [linux]
 
-  '@typescript-native-bridge/linux-x64@6.0.3-bridge.23.tsgo.7.0.2':
-    resolution: {integrity: sha512-c+/BQdjx3LtBk5mmWgPsJNfxk8fiMOIdpxMkvBHP3AoQgAMEjNc0P/YaEAeW0XDVmOu3TucHrDJAj2gUrqgHOw==}
+  '@typescript-native-bridge/linux-x64@6.0.3-tsgo.7.1.2.bridge.2':
+    resolution: {integrity: sha512-KhaseL6wTU5mT1PjCVYR5q9OcfOBr6MYVMK1eCbuqhfvQUNCeoOyFNUdp8zTr7KeerTdddH2R6OcZTJlPpb7Hg==}
     cpu: [x64]
     os: [linux]
 
-  '@typescript-native-bridge/win32-arm64@6.0.3-bridge.23.tsgo.7.0.2':
-    resolution: {integrity: sha512-HjemxES84e98c6k/dEtaG1Yxj1BhvosmAWQz6E+uyHxrCuNDZzLr3Lo8THsZXX+vHylTe004Ij7qt0ogcDhFMQ==}
+  '@typescript-native-bridge/win32-arm64@6.0.3-tsgo.7.1.2.bridge.2':
+    resolution: {integrity: sha512-D8GLuPrwHViJUCjpLZ42221CNDSabSwpmzp17sFc15vOrQjSMIzYSyYsax0oTS9zWZzLWB8lHRykY/Ojo5PV8g==}
     cpu: [arm64]
     os: [win32]
 
-  '@typescript-native-bridge/win32-x64@6.0.3-bridge.23.tsgo.7.0.2':
-    resolution: {integrity: sha512-nJA1jviOyUk05IZYKav62wURKUXOWd241DJ9OF2KZZS5ZVj0YOWwF2NULO8HFkVT0N2TTHQHlewbjXCa0NfuGA==}
+  '@typescript-native-bridge/win32-x64@6.0.3-tsgo.7.1.2.bridge.2':
+    resolution: {integrity: sha512-2nc/jDfJcdAECxl57FR4nV27K8/rDqRYfdlcK1fitZQbgsXq5OjMXcKfN35Y0MjTq4NmUgCRSm1hMrq0eECnJw==}
     cpu: [x64]
     os: [win32]
 
@@ -713,22 +754,22 @@ packages:
   '@vitest/spy@5.1.2':
     resolution: {integrity: sha512-PQl0/3+p9GaY71+MHywN6oyHfLhVDD5kcbm7oNRldA2F0ExMU3S8RQdnpteJ9gFAdK5P6KCgE6LqCpUgy57KzA==}
 
-  '@volar/language-core@2.4.34':
-    resolution: {integrity: sha512-Em1hlNRBcOVei+aVKP0YA6XFDxdLItzhfPnGsGKVSqH1ReGzWxhRYbSHkwyFY9fXwU5YVGquVxclkaRnG+Z5Uw==}
+  '@volar/language-core@2.4.35':
+    resolution: {integrity: sha512-mhwxnhBiDawIGKqb6jV2fuE51LdkzqKzfztXKhjpN8KmE1foHa7zi5yRGK/lpFXiXXKgIcUdKC/Jp8ze1g9qZw==}
 
-  '@volar/language-service@2.4.34':
-    resolution: {integrity: sha512-Stgf8/XK1LAlb8L/3F3PiSjPGMQDPhazAPK2Wf76NzsKqJYTLd95zLs4c/T22gRgtKEQTe6xCS+FBldMOMaDhw==}
+  '@volar/language-service@2.4.35':
+    resolution: {integrity: sha512-1fX84XlyaS0FJIf38/Q8MLnaFk3Xcn2EYjwRJvTHpEtRsfY51zJRbmMLbcZARaY3ggsrkBeOJthuOvdylJspwQ==}
     peerDependencies:
       typescript: <7
     peerDependenciesMeta:
       typescript:
         optional: true
 
-  '@volar/source-map@2.4.34':
-    resolution: {integrity: sha512-UA2cdY/GcxSBxSHNKKKRRTxnMbjuLUdn0L5PIYEptWX+kJasHxxirnZa61UMuKINH4dWMP7JbdvrBaHehO0ZRw==}
+  '@volar/source-map@2.4.35':
+    resolution: {integrity: sha512-nu5HHN/pgQQfYAi7pKanGHva9Tp/k/uKSsHF5iMM1Z2NZLd6jUrZvqbYqoph7EHn4Tp/IENDDB++gGicyPxXiA==}
 
-  '@volar/typescript@2.4.34':
-    resolution: {integrity: sha512-Hl+iIEZERRbDT0ijHujUj8Q0D8puGTFACD7zNvcRkMGtLB/Qdm7I9gCUEUsjbQmu8lskHAV20ok9LpLV0Qt9vQ==}
+  '@volar/typescript@2.4.35':
+    resolution: {integrity: sha512-vwGTiK/ZEh72+VryIUj7MWJKFmktfsscRGJmLAT9OgymS3v5GSmsv8EkKwypRENed1KVY6VblhiQhSixm2sV1Q==}
     peerDependencies:
       typescript: <7
     peerDependenciesMeta:
@@ -768,8 +809,8 @@ packages:
   '@vue/devtools-shared@8.2.1':
     resolution: {integrity: sha512-Fkac7lUdGReh6pVOi3AYPRGe82LQqRmAfThW7RRligOAP0ZA/Z1z9XLHDM9dv34pV2HRc79DK8uKPeG2fLnA/g==}
 
-  '@vue/language-core@3.4.3':
-    resolution: {integrity: sha512-XfAZ1vbY5zdarKXVrgIqC8QzYsH6Trj9SH3lqEE/XOKx1YQNop26p5ylk8RatqMEhG1APzRX9luHc3dr3GDzfg==}
+  '@vue/language-core@3.4.4':
+    resolution: {integrity: sha512-FOsM2fR/K2twyC29ZfMvAf2ldW7w5N+GX7pL7n4oyi9bJDvMC7HKLSBUq8CdKUPtcBnqlS4jC9dD1MPa0oGB2Q==}
 
   '@vue/reactivity@3.5.48':
     resolution: {integrity: sha512-WRxdFLPq8nEx7/jMx69G36OE42K5eTqTYu/2j0Bq+CnaCnMWluWRrFTLCKzu5hVC/tTBwVvAElhR2weLnViY/g==}
@@ -844,8 +885,21 @@ packages:
     resolution: {integrity: sha512-KzvoxDfXNz2Gm8KYLh47K3qcY3Zza3WKOuh2xoqa7LBu6MDKWAZLovJtU9DuAd/Er+rhQHCRn619lHS5U+qmhw==}
     engines: {node: ^22.18.0 || >=24.11.0}
 
+  balanced-match@1.0.2:
+    resolution: {integrity: sha512-3oSeUO0TMV67hN1AmbXsK4yaqU7tjiHlbxRDZOpH0KW9+CeX4bRAaX0Anxt0tx2MrpRpWwQaPwIlISEJhYU5Pw==}
+
+  big-integer@1.6.52:
+    resolution: {integrity: sha512-QxD8cf2eVqJOOz63z6JIN9BzvVs/dlySa5HGSBH5xtR8dPteIRQnBxxKqkNTiT6jbDTF6jAfrd4oMcND9RGbQg==}
+    engines: {node: '>=0.6'}
+
   birpc@2.9.0:
     resolution: {integrity: sha512-KrayHS5pBi69Xi9JmvoqrIgYGDkD6mcSe/i6YKi3w5kekCLzrX4+nawcXqrj2tIp50Kw/mT/s3p+GVK0A0sKxw==}
+
+  brace-expansion@1.1.22:
+    resolution: {integrity: sha512-CKLDTuSsN0+r1ThM0WkzzBI7dnPI6xEGfa/JnVYIK9JNBA1N1NyPwXVHor//NKD/y3sDxp764sZdLhFK7pH8XQ==}
+
+  broadcast-channel@3.7.0:
+    resolution: {integrity: sha512-cIAKJXAxGJceNZGTZSBzMxzyOn72cVgPnKx4dc6LRjQgbaJUQqhy5rzL3zbMxkMWsGKkv2hSFkPRMEXfoMZ2Mg==}
 
   chai@6.3.0:
     resolution: {integrity: sha512-XWAtwJ6OHO+tj0EKCs0Y2UamnyOxseZWltU4x2U2wh8g4AigdjwvtUjvLP2tqkA/avxHEtzxNaqGq/YGNwckKg==}
@@ -859,6 +913,9 @@ packages:
     resolution: {integrity: sha512-Ec2Z7wpcKBiMpR7DxteoqS/sq5G5d2A4fpxzPv6+fD7xNNdrTghn7L11YwV5EN1B3i72Erc3XVT5FkWIDx90+A==}
     engines: {node: '>= 22.22'}
 
+  concat-map@0.0.1:
+    resolution: {integrity: sha512-/Srv4dswyQNBfohGpz9o6Yb3Gz3SrUDqBH5rTuhGR7ahtlbYKnVxw2bCFMRljaA7EXHaXZ8wsHdodFvbkhKmqg==}
+
   confbox@0.1.8:
     resolution: {integrity: sha512-RMtmw0iFkeR4YV+fUOSucriAQNb9g8zFR52MWCtl+cCZOFRNL6zeB395vPzFhEjjn4fMxXudmELnl/KF/WrK6w==}
 
@@ -871,6 +928,9 @@ packages:
   detect-libc@2.1.2:
     resolution: {integrity: sha512-Btj2BOOO83o3WyH59e8MgXsxEQVcarkUOpEYrubB0urwnN10yQ364rsiByU11nZlqWYZm05i/of7io4mzihBtQ==}
     engines: {node: '>=8'}
+
+  detect-node@2.1.0:
+    resolution: {integrity: sha512-T0NIuQpnTvFDATNuHN5roPwSBG83rFsuO+MXXH9/3N1eFbn4wcPjttvjMLEPWJ0RGUYgQE7cGgS3tNxbqCGM7g==}
 
   enhanced-resolve@5.26.1:
     resolution: {integrity: sha512-PPnnSJq3azKOIewXR/uppBV/6h98dprBJ/WaQ9Qgj10xX1lJLNfg+XShpbsrSqcDSy2yYYyhfXM1wWhftqgyzw==}
@@ -910,10 +970,17 @@ packages:
       picomatch:
         optional: true
 
+  fs.realpath@1.0.0:
+    resolution: {integrity: sha512-OO0pH2lK6a0hZnAdau5ItzHPI6pUlvI7jMVnxUQRtw4owF2wk8lOSabtGDCTP4Ggrg2MbGnWO9X8K1t4+fGMDw==}
+
   fsevents@2.3.3:
     resolution: {integrity: sha512-5xoDfX+fL7faATnagmWPpbFtwh/R77WmMMqqHGS65C3vvB0YHrgF+B1YmZ3441tMj5n63k0212XNoJwzlhffQw==}
     engines: {node: ^8.16.0 || ^10.6.0 || >=11.0.0}
     os: [darwin]
+
+  glob@7.2.3:
+    resolution: {integrity: sha512-nFR0zLpU2YCaRxwoCJvL6UvCH2JFyFVIvwTLsIf21AuHlMskA1hhTdk+LlYJtOlYt9v6dvszD2BGRqBL+iQK9Q==}
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 
   graceful-fs@4.2.11:
     resolution: {integrity: sha512-RbJ5/jmFcNNCcDV5o9eTnBLJ/HszWV0P73bc+Ff4nS/rJj+YaS6IGyiOL0VoBYX+l1Wrl3k63h/KrH+nhJ0XvQ==}
@@ -923,6 +990,13 @@ packages:
 
   immutable@5.2.1:
     resolution: {integrity: sha512-CgXNM1BhKqpMjFHTyqQSk09OWqzHNJ/U4BdeBgXoBdR2DdgBdOSv131cO1/YMgzopqnka3B/i949UaMLEKUxOA==}
+
+  inflight@1.0.6:
+    resolution: {integrity: sha512-k92I/b08q4wvFscXCLvqfsHCrjrF7yiXsQuIVvVE7N82W3+aqpzuUdBbfhWcy/FZR3/4IgflMgKLOsvPDrGCJA==}
+    deprecated: This module is not supported, and leaks memory. Do not use it. Check out lru-cache if you want a good and tested way to coalesce async requests by a key value, which is much more comprehensive and powerful.
+
+  inherits@2.0.4:
+    resolution: {integrity: sha512-k/vGaX4/Yla3WzyMCvTQOXYeIHvqOKtnqBduzTHpzpQZzAskKMhZ2K+EnBiSM9zGSoIFeMpXKxa4dYeZIQqewQ==}
 
   is-extglob@2.1.1:
     resolution: {integrity: sha512-SbKbANkN603Vi4jEZv49LeVJMn4yGwsbzZworEoyEiutsN3nJYdbO36zfhGJ6QEDpOZIFkDtnq5JRxmvl3jsoQ==}
@@ -935,6 +1009,12 @@ packages:
   jiti@2.7.0:
     resolution: {integrity: sha512-AC/7JofJvZGrrneWNaEnJeOLUx+JlGt7tNa0wZiRPT4MY1wmfKjt2+6O2p2uz2+skll8OZZmJMNqeke7kKbNgQ==}
     hasBin: true
+
+  js-sha3@0.8.0:
+    resolution: {integrity: sha512-gF1cRrHhIzNfToc802P800N8PpXS+evLLXfsVpowqmAFR9uwbi89WvXg2QspOmXL8QL86J4T1EpFu+yUkwJY3Q==}
+
+  js-tokens@4.0.0:
+    resolution: {integrity: sha512-RdJUflcE3cUzKiMqQgsCu06FPu9UdIJO0beYbPhHN4k6apgJtifcoCtT9bcxOpYBtpD2kCM6Sbzg4CausW/PKQ==}
 
   lightningcss-android-arm64@1.33.0:
     resolution: {integrity: sha512-gEpRTalKdosp4Bb8qWtc2iOgE5SeIHlpS1up9bFq2wAyYhl1UdTObYiHe98zEM9SQvSoqQZ1IQD0JNpg3Ml5pg==}
@@ -1018,6 +1098,10 @@ packages:
     resolution: {integrity: sha512-xvTNwM27EpU+fkLSpo33Pq/nm8m5zNf0aU/hF4W4ZM9RHQjVZa5KTmmXIzEzVsdI09NOUqj0djHhTv96sUowSQ==}
     engines: {node: '>=20.19.0'}
 
+  loose-envify@1.4.0:
+    resolution: {integrity: sha512-lyuxPGr/Wfhrlem2CL/UcnUc1zcqKAImBDzukY7Y5F/yQiNdko6+fRLevlw1HgMySw7f611UIY408EtxRSoK3Q==}
+    hasBin: true
+
   magic-string-ast@1.0.3:
     resolution: {integrity: sha512-CvkkH1i81zl7mmb94DsRiFeG9V2fR2JeuK8yDgS8oiZSFa++wWLEgZ5ufEOyLHbvSbD1gTRKv9NdX69Rnvr9JA==}
     engines: {node: '>=20.19.0'}
@@ -1028,15 +1112,23 @@ packages:
   magic-string@1.4.5:
     resolution: {integrity: sha512-oLLC2+YvQUfAa+vxoufE/yc1icb87M9iXIRqAoR/2EhE/8cb3SF/+Gi0c2By1B+5Vz2e2vQtUvHiu1+63Znh+w==}
 
+  match-sorter@6.3.4:
+    resolution: {integrity: sha512-jfZW7cWS5y/1xswZo8VBOdudUiSd9nifYRWphc9M5D/ee4w4AoXLgBEdRbgVaxbMuagBPeUC5y2Hi8DO6o9aDg==}
+
+  microseconds@0.2.0:
+    resolution: {integrity: sha512-n7DHHMjR1avBbSpsTBj6fmMGh2AGrifVV4e+WYc3Q9lO+xnSZ3NyhcBND3vzzatt05LFhoKFRxrIyklmLlUtyA==}
+
+  minimatch@3.1.5:
+    resolution: {integrity: sha512-VgjWUsnnT6n+NUk6eZq77zeFdpW2LWDzP6zFGrCbHXiYNul5Dzqk2HHQ5uFH2DNW5Xbp8+jVzaeNt94ssEEl4w==}
+
   mlly@1.8.2:
     resolution: {integrity: sha512-d+ObxMQFmbt10sretNDytwt85VrbkhhUA/JBGm1MPaWJ65Cl4wOgLaB1NYvJSZ0Ef03MMEU/0xpPMXUIQ29UfA==}
 
   muggle-string@0.4.1:
     resolution: {integrity: sha512-VNTrAak/KhO2i8dqqnqnAHOa3cYBwXEZe9h+D5h/1ZqFSTEFHdM65lR7RoIqq3tBBYavsOXV84NoHXZ0AkPyqQ==}
 
-  muggle-string@1.0.6:
-    resolution: {integrity: sha512-kB/+YLCZXJP3ippQ1c3NG376og/Qz+pfojyYHKFQYf+2b43HJwGDy9tEY3HQfeAcrwqiuYg/Oe1ICQeNSviDTw==}
-    engines: {node: '>=12'}
+  nano-time@1.0.0:
+    resolution: {integrity: sha512-flnngywOoQ0lLQOTRNexn2gGSNuM9bKj9RZAWSzhQ+UJYaAFG9bac4DW9VHjUAzrOaIcajHybCTHe/bkvozQqA==}
 
   nanoid@3.3.20:
     resolution: {integrity: sha512-uKdg2G3GNCKQn9byYOpxbGqrT2fGO5KRt5J/8b3pok8rT6qxGWF6hxMyJiEYtAf+FVyYuD9hRaDqX5uPFYJ4ZQ==}
@@ -1055,12 +1147,34 @@ packages:
   nostics@1.4.0:
     resolution: {integrity: sha512-WjXHOuNuzY3MPKOoCT2zL1Sa3cS2mOUe4o8F94JvBOH2cGfyNItbQmCb2pNHIxoodd5O+vtmmHq7PoSZVGgCHA==}
 
+  oblivious-set@1.0.0:
+    resolution: {integrity: sha512-z+pI07qxo4c2CulUHCDf9lcqDlMSo72N/4rLUpRXf6fu+q8vjt8y0xS+Tlf8NTJDdTXHbdeO1n3MlbctwEoXZw==}
+
   obug@3.0.0:
     resolution: {integrity: sha512-5vvB5+W7ePv+p3uqxi+RcW1XAzLW0/hxt3/4X4Lc4qHudzOhmBiBwOY6DRob4WnanAEGvNcLjF+KNOufrUoEQw==}
     engines: {node: '>=12.20.0'}
 
+  once@1.4.0:
+    resolution: {integrity: sha512-lNaJgI+2Q5URQBkccEKHTQOPaXdUxnZZElQTZY0MFUAuaEqe1E+Nyvgdz/aIyNi6Z9MzO5dv1H8n58/GELp3+w==}
+
+  openvue@1.2.0:
+    resolution: {integrity: sha512-4mTDOXFeD1+/7mRuPSd09KyZnYKTOm82X62RvmaL1Wmnv9bAHODOfVMx7qc2SV8hkLkDEVtYK28XCCOtzPKbAg==}
+    engines: {node: '>=12.11.0'}
+    peerDependencies:
+      chart.js: ^4.0.0
+      quill: ^2.0.0
+    peerDependenciesMeta:
+      chart.js:
+        optional: true
+      quill:
+        optional: true
+
   path-browserify@1.0.1:
     resolution: {integrity: sha512-b7uo2UCUOYZcnF/3ID0lulOJi/bafxa1xPe7ZPsammBSpjSWQkjNxlt635YGS2MiR9GjvuXCtz2emr3jbsz98g==}
+
+  path-is-absolute@1.0.1:
+    resolution: {integrity: sha512-AVbw3UJ2e9bq64vSaS9Am0fje1Pa8pbGqTTsmXfaIiMpnr5DlDhfJOuLj9Sf95ZPVDAUerDfEk88MPmPe7UCQg==}
+    engines: {node: '>=0.10.0'}
 
   pathe@2.0.3:
     resolution: {integrity: sha512-WUjGcAqP1gQacoQe+OBJsFA7Ld4DyXuUIjZ5cc75cLHvJ7dtNsTugphxIADwspS+AraAUePCKrSVtPLFj/F88w==}
@@ -1085,16 +1199,27 @@ packages:
     resolution: {integrity: sha512-BcO2AITrmcLMT9E6ePMePF2b8zIO3bDQrwcojnCZFncJ0V5cdITS09TOST7mj1wm/lCCMPmwkYUX3kY5zdLifA==}
     engines: {node: ^10 || ^12 || >=14}
 
-  primevue@3.53.1:
-    resolution: {integrity: sha512-Bp4peZPdhfKYXwvtsOGGh5dfgmTelm+LZEZKGs/c5mOHhsUJ6xi3EcOZoQVI6oklS946ayMQvgD5L0S7itGO0g==}
-    peerDependencies:
-      vue: ^3.0.0
-
   quansync@0.2.11:
     resolution: {integrity: sha512-AifT7QEbW9Nri4tAwR5M/uzpBuqfZf+zwaEM/QkzEjj7NBuFD2rBuy0K3dE+8wltbezDV7JMA0WfnCPYRSYbXA==}
 
   quansync@1.0.0:
     resolution: {integrity: sha512-5xZacEEufv3HSTPQuchrvV6soaiACMFnq1H8wkVioctoH3TRha9Sz66lOxRwPK/qZj7HPiSveih9yAyh98gvqA==}
+
+  react-query@3.39.3:
+    resolution: {integrity: sha512-nLfLz7GiohKTJDuT4us4X3h/8unOh+00MLb2yJoGTPjxKs2bc1iDhkNx2bd5MKklXnOD3NrVZ+J2UXujA5In4g==}
+    peerDependencies:
+      react: ^16.8.0 || ^17.0.0 || ^18.0.0
+      react-dom: '*'
+      react-native: '*'
+    peerDependenciesMeta:
+      react-dom:
+        optional: true
+      react-native:
+        optional: true
+
+  react@18.2.0:
+    resolution: {integrity: sha512-/3IjMdb2L9QbBdWiW5e3P2/npwMBaU9mHCSCUzNln0ZCYbcfTsGbTJrU/kGemdH2IWmB2ioZ+zkxtmq6g09fGQ==}
+    engines: {node: '>=0.10.0'}
 
   readdirp@4.1.2:
     resolution: {integrity: sha512-GDhwkLfywWL2s6vEjyhri+eXmfH6j1L7JE27WhqLeYzoh/A3DBaYGEj2H/HFZCn/kMfim73FXxEJTw06WtxQwg==}
@@ -1103,6 +1228,14 @@ packages:
   readdirp@5.1.1:
     resolution: {integrity: sha512-Kko+Y5XQ6fM+Ce3dq3m9YGxnacYZYl9cA1wZjaF3Vbry2L3i1qVg8+CAgNPsXRArPMUMCaOR7oa9Nqntc43JKA==}
     engines: {node: '>= 20.19.0'}
+
+  remove-accents@0.5.0:
+    resolution: {integrity: sha512-8g3/Otx1eJaVD12e31UbJj1YzdtVvzH85HV7t+9MJYk/u3XmkOUJ5Ys9wQrf9PCPK8+xn4ymzqYCiZl6QWKn+A==}
+
+  rimraf@3.0.2:
+    resolution: {integrity: sha512-JZkJMZkAGFFPP2YqXZXPbMlMBgsxzE8ILs4lMIX/2o0L9UBw9O/Y3o6wFw/i9YLapcUJWwqbi3kdxIPdC62TIA==}
+    deprecated: Rimraf versions prior to v4 are no longer supported
+    hasBin: true
 
   rolldown@1.5.1:
     resolution: {integrity: sha512-KWyt0TfYKmhdnGQk1+fXT2KWrH6bwdBL3hbUk4or2hA5NO3pVaKSY4905CwzntZi1pXIp9tcKNazviqlm0JAwQ==}
@@ -1124,6 +1257,11 @@ packages:
   std-env@4.3.0:
     resolution: {integrity: sha512-OtU/EgQ1kIm5KwqQpBC6ZEMXrZRui11w8zgfTWp8cdO9B8OaPsbA8bTHO2P+HNo1VlUTGMVBwPhydu6poeXiag==}
 
+  tailwindcss-primeui@0.6.1:
+    resolution: {integrity: sha512-T69Rylcrmnt8zy9ik+qZvsLuRIrS9/k6rYJSIgZ1trnbEzGDDQSCIdmfyZknevqiHwpSJHSmQ9XT2C+S/hJY4A==}
+    peerDependencies:
+      tailwindcss: '>=3.1.0'
+
   tailwindcss@4.3.5:
     resolution: {integrity: sha512-FcQk9BuffmEHJP2G0XmB2SplU1aLTI7j07Kunk+U74Ny+XiWOtzXz9aujFZ/avntw1e2cOv/3PkgzflQ7gX2vQ==}
 
@@ -1143,8 +1281,8 @@ packages:
     resolution: {integrity: sha512-wXR/dYpcqKmfWpEdZjiKJOwCNFndD0DMnrW/cYjVGttEkBfVgcLFHoNrlj47mjOVic9yyNu65alsgF4NQyTa2g==}
     engines: {node: '>=12.0.0'}
 
-  typescript-native-bridge@6.0.3-bridge.23.tsgo.7.0.2:
-    resolution: {integrity: sha512-xd7YbXtl9CT3OlEUJHjcnuVIwEIRmEMRRek0prB5X26u/dbwM2DPOZ6dRq2vFp+lYmeBZfNm0s9UlVq5tYs5Dw==}
+  typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2:
+    resolution: {integrity: sha512-d45SgZ80946vo3kisTNBTB6vylMGKTgT4COz+6aAf7spyRYFYpktNEm8nzOJJp8uDhCto7gkWebJnoGVTIX9ww==}
     engines: {node: '>=20.19'}
     hasBin: true
 
@@ -1153,6 +1291,9 @@ packages:
 
   undici-types@7.24.6:
     resolution: {integrity: sha512-WRNW+sJgj5OBN4/0JpHFqtqzhpbnV0GuB+OozA9gCL7a993SmU+1JBZCzLNxYsbMfIeDL+lTsphD5jN5N+n0zg==}
+
+  unload@2.2.0:
+    resolution: {integrity: sha512-B60uB5TNBLtN6/LsgAf3udH9saB5p7gqJwcFfbOEZ8BcBHnGwCf6G/TGiEqkRAxX7zAFIUtzdrXQSdL3Q/wqNA==}
 
   unplugin-utils@0.3.2:
     resolution: {integrity: sha512-xVToRh2CTmLk2HnEG7ac4rl1MJTT3RFkpS8B++/SnB0kXvuaavD+n3m/vrzyWQOdJNSZQACnbz01pnppbwV5BA==}
@@ -1194,8 +1335,8 @@ packages:
       webpack:
         optional: true
 
-  vite@8.4.4:
-    resolution: {integrity: sha512-UTXAyqEBRcwJNo562rfFirbxBDHRJg7RbYGBdSDsBp+UyZQqc3aOX39Mi0ga4gPT8T0/9w8lMTaDC/RTaJO+RQ==}
+  vite@8.4.5:
+    resolution: {integrity: sha512-D1pBGmAqvuYEVw9z3VK+O6fJfBwr5/C8DFo7oTls79y0gf3lLyXI1zGn8T1mQMenZtdcSPtsB6ag0VsX3sLAhA==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
     peerDependencies:
@@ -1294,14 +1435,36 @@ packages:
   vscode-uri@3.2.0:
     resolution: {integrity: sha512-m2gXo3bn0G1kT9InzMf07fTbqMbGtyckj3bH5ktLO+1Ssv+yiATZ4dhwaQv9UZWxJh6E9IFGnQyjgWVDWVBDrg==}
 
-  vue-i18n@11.5.2:
-    resolution: {integrity: sha512-dkhKRzb8KyhJSJbpT8RIuuRqfDQZR5cX7RYr3cfrEjwIj08KhybkYFdfJTo888XZOBT4vohYQq6y9wdD4KsZjw==}
+  vue-demi@0.10.1:
+    resolution: {integrity: sha512-L6Oi+BvmMv6YXvqv5rJNCFHEKSVu7llpWWJczqmAQYOdmPPw5PNYoz1KKS//Fxhi+4QP64dsPjtmvnYGo1jemA==}
+    hasBin: true
+    peerDependencies:
+      '@vue/composition-api': ^1.0.0-rc.1
+      vue: ^2.6.0 || >=3.0.0
+    peerDependenciesMeta:
+      '@vue/composition-api':
+        optional: true
+
+  vue-i18n@11.5.3:
+    resolution: {integrity: sha512-4gsMlEhHg1+WCnhkx/9S3kWnydk5W7h4xINmhoPM+r9KIRU2gKVpUjDH4gPoJuag1ei0gqSjTwy4SY+I5UTnyQ==}
     engines: {node: '>= 22'}
     peerDependencies:
       vue: ^3.0.0
 
-  vue-router@5.7.5:
-    resolution: {integrity: sha512-2YSXFB/NjIGlWH47gca4tnNlxDWJkK7pcFRvHZMCCiBY3oVWQ4Yk6l2DtP22Bw8Qy5ZPVgYS4+04TaOTPsWiVQ==}
+  vue-query@1.26.0:
+    resolution: {integrity: sha512-78JbnLX/3tDll5kDr6PUasRWn05BeWm7yJNeUezA9INrn3AgTCLbsEctnlw6/wM6HiRqFj9F+mf+ruZusyiVOg==}
+    peerDependencies:
+      '@nuxtjs/composition-api': ^0.28.0
+      '@vue/composition-api': ^1.1.2
+      vue: ^2.0.0 || >=3.0.0
+    peerDependenciesMeta:
+      '@nuxtjs/composition-api':
+        optional: true
+      '@vue/composition-api':
+        optional: true
+
+  vue-router@5.7.6:
+    resolution: {integrity: sha512-bOdyiLOAwf+f5Kzr65M3Ab72mNpLc1mSrS0G+Bq0isu0wxK8D4aYVQLW/jac1s5NRn0+nEYwqEH66PTEWxpu2g==}
     peerDependencies:
       '@pinia/colada': ^2.0.2
       '@vue/compiler-sfc': ^3.5.34 || ^3.6.0-0 || ^4.0.0-0
@@ -1318,8 +1481,8 @@ packages:
       vite:
         optional: true
 
-  vue-tsc@3.4.3:
-    resolution: {integrity: sha512-R7/65dXGOWkfE66xu4QX64KI24GtfNKUvtd718vWNVIMuSl9pqXdbHhBWahsqxEx2TKVOhPxApvme3pVMJqStQ==}
+  vue-tsc@3.4.4:
+    resolution: {integrity: sha512-30Igwsx8RSOw2/KgDFWRr4wOtcJUXukRzlB8VTLrdNqObCcsFpI/mFs7/0K08YB4L+qe7FugeRKzUEKJIMKojg==}
     hasBin: true
     peerDependencies:
       typescript: '>=5.0.0'
@@ -1339,6 +1502,9 @@ packages:
     resolution: {integrity: sha512-Tb2FUhB4vUsGQlfSquQLYkApkuPAFQXGFzxWKHHumVz2dK+X1RUm/HnID4+TfIGYJ1kTcwOaCk/buYCEJr6YjQ==}
     engines: {node: '>=20.11'}
     hasBin: true
+
+  wrappy@1.0.2:
+    resolution: {integrity: sha512-l4Sp/DRseor9wL6EvV2+TuQn63dMkPjZ/sp9XkghTEbV9KlPS1xUsZ3u7/IQO4wxtcFB4bgpQPRcR3QCvezPcQ==}
 
   yaml@2.9.0:
     resolution: {integrity: sha512-2AvhNX3mb8zd6Zy7INTtSpl1F15HW6Wnqj0srWlkKLcpYl/gMIMJiyuGq2KeI2YFxUPjdlB+3Lc10seMLtL4cA==}
@@ -1363,6 +1529,8 @@ snapshots:
     dependencies:
       '@babel/types': 8.0.6
 
+  '@babel/runtime@7.28.6': {}
+
   '@babel/types@7.29.20':
     dependencies:
       '@babel/helper-string-parser': 7.29.20
@@ -1373,47 +1541,47 @@ snapshots:
       '@babel/helper-string-parser': 8.0.6
       '@babel/helper-validator-identifier': 8.0.6
 
-  '@biomejs/biome@2.6.11':
+  '@biomejs/biome@2.6.12':
     optionalDependencies:
-      '@biomejs/cli-android-arm64': 2.6.11
-      '@biomejs/cli-android-x64': 2.6.11
-      '@biomejs/cli-darwin-arm64': 2.6.11
-      '@biomejs/cli-darwin-x64': 2.6.11
-      '@biomejs/cli-linux-arm64': 2.6.11
-      '@biomejs/cli-linux-arm64-musl': 2.6.11
-      '@biomejs/cli-linux-x64': 2.6.11
-      '@biomejs/cli-linux-x64-musl': 2.6.11
-      '@biomejs/cli-win32-arm64': 2.6.11
-      '@biomejs/cli-win32-x64': 2.6.11
+      '@biomejs/cli-android-arm64': 2.6.12
+      '@biomejs/cli-android-x64': 2.6.12
+      '@biomejs/cli-darwin-arm64': 2.6.12
+      '@biomejs/cli-darwin-x64': 2.6.12
+      '@biomejs/cli-linux-arm64': 2.6.12
+      '@biomejs/cli-linux-arm64-musl': 2.6.12
+      '@biomejs/cli-linux-x64': 2.6.12
+      '@biomejs/cli-linux-x64-musl': 2.6.12
+      '@biomejs/cli-win32-arm64': 2.6.12
+      '@biomejs/cli-win32-x64': 2.6.12
 
-  '@biomejs/cli-android-arm64@2.6.11':
+  '@biomejs/cli-android-arm64@2.6.12':
     optional: true
 
-  '@biomejs/cli-android-x64@2.6.11':
+  '@biomejs/cli-android-x64@2.6.12':
     optional: true
 
-  '@biomejs/cli-darwin-arm64@2.6.11':
+  '@biomejs/cli-darwin-arm64@2.6.12':
     optional: true
 
-  '@biomejs/cli-darwin-x64@2.6.11':
+  '@biomejs/cli-darwin-x64@2.6.12':
     optional: true
 
-  '@biomejs/cli-linux-arm64-musl@2.6.11':
+  '@biomejs/cli-linux-arm64-musl@2.6.12':
     optional: true
 
-  '@biomejs/cli-linux-arm64@2.6.11':
+  '@biomejs/cli-linux-arm64@2.6.12':
     optional: true
 
-  '@biomejs/cli-linux-x64-musl@2.6.11':
+  '@biomejs/cli-linux-x64-musl@2.6.12':
     optional: true
 
-  '@biomejs/cli-linux-x64@2.6.11':
+  '@biomejs/cli-linux-x64@2.6.12':
     optional: true
 
-  '@biomejs/cli-win32-arm64@2.6.11':
+  '@biomejs/cli-win32-arm64@2.6.12':
     optional: true
 
-  '@biomejs/cli-win32-x64@2.6.11':
+  '@biomejs/cli-win32-x64@2.6.12':
     optional: true
 
   '@esbuild/aix-ppc64@0.27.3':
@@ -1494,23 +1662,23 @@ snapshots:
   '@esbuild/win32-x64@0.27.3':
     optional: true
 
-  '@intlify/core-base@11.5.2':
+  '@intlify/core-base@11.5.3':
     dependencies:
-      '@intlify/devtools-types': 11.5.2
-      '@intlify/message-compiler': 11.5.2
-      '@intlify/shared': 11.5.2
+      '@intlify/devtools-types': 11.5.3
+      '@intlify/message-compiler': 11.5.3
+      '@intlify/shared': 11.5.3
 
-  '@intlify/devtools-types@11.5.2':
+  '@intlify/devtools-types@11.5.3':
     dependencies:
-      '@intlify/core-base': 11.5.2
-      '@intlify/shared': 11.5.2
+      '@intlify/core-base': 11.5.3
+      '@intlify/shared': 11.5.3
 
-  '@intlify/message-compiler@11.5.2':
+  '@intlify/message-compiler@11.5.3':
     dependencies:
-      '@intlify/shared': 11.5.2
+      '@intlify/shared': 11.5.3
       source-map-js: 1.3.0
 
-  '@intlify/shared@11.5.2': {}
+  '@intlify/shared@11.5.3': {}
 
   '@jridgewell/gen-mapping@0.3.13':
     dependencies:
@@ -1532,6 +1700,39 @@ snapshots:
       '@jridgewell/sourcemap-codec': 1.6.0
 
   '@mdi/js@7.4.47': {}
+
+  '@openuxkit/styled@1.0.0':
+    dependencies:
+      '@openuxkit/utils': 1.0.1
+
+  '@openuxkit/styles@1.1.0':
+    dependencies:
+      '@openuxkit/styled': 1.0.0
+
+  '@openuxkit/themes@1.2.0':
+    dependencies:
+      '@openuxkit/styled': 1.0.0
+
+  '@openuxkit/utils@1.0.1': {}
+
+  '@openvue/core@1.2.0(vue@3.5.48(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2))':
+    dependencies:
+      '@openuxkit/styled': 1.0.0
+      '@openuxkit/styles': 1.1.0
+      '@openuxkit/utils': 1.0.1
+      vue: 3.5.48(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2)
+
+  '@openvue/icons@1.2.0(vue@3.5.48(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2))':
+    dependencies:
+      '@openuxkit/utils': 1.0.1
+      '@openvue/core': 1.2.0(vue@3.5.48(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2))
+    transitivePeerDependencies:
+      - vue
+
+  '@openvue/themes@1.2.0':
+    dependencies:
+      '@openuxkit/styled': 1.0.0
+      '@openuxkit/themes': 1.2.0
 
   '@oxc-project/types@0.163.0': {}
 
@@ -1705,12 +1906,12 @@ snapshots:
       '@tailwindcss/oxide-win32-arm64-msvc': 4.3.5
       '@tailwindcss/oxide-win32-x64-msvc': 4.3.5
 
-  '@tailwindcss/vite@4.3.5(vite@8.4.4(@types/node@24.19.5)(esbuild@0.27.3)(jiti@2.7.0)(sass@1.98.0)(yaml@2.9.0))':
+  '@tailwindcss/vite@4.3.5(vite@8.4.5(@types/node@24.19.5)(esbuild@0.27.3)(jiti@2.7.0)(sass@1.98.0)(yaml@2.9.0))':
     dependencies:
       '@tailwindcss/node': 4.3.5
       '@tailwindcss/oxide': 4.3.5
       tailwindcss: 4.3.5
-      vite: 8.4.4(@types/node@24.19.5)(esbuild@0.27.3)(jiti@2.7.0)(sass@1.98.0)(yaml@2.9.0)
+      vite: 8.4.5(@types/node@24.19.5)(esbuild@0.27.3)(jiti@2.7.0)(sass@1.98.0)(yaml@2.9.0)
 
   '@types/chai@5.2.3':
     dependencies:
@@ -1727,69 +1928,69 @@ snapshots:
 
   '@types/web-bluetooth@0.0.22': {}
 
-  '@typescript-native-bridge/darwin-arm64@6.0.3-bridge.23.tsgo.7.0.2':
+  '@typescript-native-bridge/darwin-arm64@6.0.3-tsgo.7.1.2.bridge.2':
     optional: true
 
-  '@typescript-native-bridge/darwin-x64@6.0.3-bridge.23.tsgo.7.0.2':
+  '@typescript-native-bridge/darwin-x64@6.0.3-tsgo.7.1.2.bridge.2':
     optional: true
 
-  '@typescript-native-bridge/linux-arm64@6.0.3-bridge.23.tsgo.7.0.2':
+  '@typescript-native-bridge/linux-arm64@6.0.3-tsgo.7.1.2.bridge.2':
     optional: true
 
-  '@typescript-native-bridge/linux-arm@6.0.3-bridge.23.tsgo.7.0.2':
+  '@typescript-native-bridge/linux-arm@6.0.3-tsgo.7.1.2.bridge.2':
     optional: true
 
-  '@typescript-native-bridge/linux-x64@6.0.3-bridge.23.tsgo.7.0.2':
+  '@typescript-native-bridge/linux-x64@6.0.3-tsgo.7.1.2.bridge.2':
     optional: true
 
-  '@typescript-native-bridge/win32-arm64@6.0.3-bridge.23.tsgo.7.0.2':
+  '@typescript-native-bridge/win32-arm64@6.0.3-tsgo.7.1.2.bridge.2':
     optional: true
 
-  '@typescript-native-bridge/win32-x64@6.0.3-bridge.23.tsgo.7.0.2':
+  '@typescript-native-bridge/win32-x64@6.0.3-tsgo.7.1.2.bridge.2':
     optional: true
 
-  '@vitejs/plugin-vue@6.1.2(vite@8.4.4(@types/node@24.19.5)(esbuild@0.27.3)(jiti@2.7.0)(sass@1.98.0)(yaml@2.9.0))(vue@3.5.48(typescript-native-bridge@6.0.3-bridge.23.tsgo.7.0.2))':
+  '@vitejs/plugin-vue@6.1.2(vite@8.4.5(@types/node@24.19.5)(esbuild@0.27.3)(jiti@2.7.0)(sass@1.98.0)(yaml@2.9.0))(vue@3.5.48(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2))':
     dependencies:
       '@rolldown/pluginutils': 1.1.2
-      vite: 8.4.4(@types/node@24.19.5)(esbuild@0.27.3)(jiti@2.7.0)(sass@1.98.0)(yaml@2.9.0)
-      vue: 3.5.48(typescript-native-bridge@6.0.3-bridge.23.tsgo.7.0.2)
+      vite: 8.4.5(@types/node@24.19.5)(esbuild@0.27.3)(jiti@2.7.0)(sass@1.98.0)(yaml@2.9.0)
+      vue: 3.5.48(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2)
 
-  '@vitest/mocker@5.1.2(vite@8.4.4(@types/node@24.19.5)(esbuild@0.27.3)(jiti@2.7.0)(sass@1.98.0)(yaml@2.9.0))':
+  '@vitest/mocker@5.1.2(vite@8.4.5(@types/node@24.19.5)(esbuild@0.27.3)(jiti@2.7.0)(sass@1.98.0)(yaml@2.9.0))':
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       '@vitest/spy': 5.1.2
       estree-walker: 3.0.3
       magic-string: 1.4.5
     optionalDependencies:
-      vite: 8.4.4(@types/node@24.19.5)(esbuild@0.27.3)(jiti@2.7.0)(sass@1.98.0)(yaml@2.9.0)
+      vite: 8.4.5(@types/node@24.19.5)(esbuild@0.27.3)(jiti@2.7.0)(sass@1.98.0)(yaml@2.9.0)
 
   '@vitest/spy@5.1.2': {}
 
-  '@volar/language-core@2.4.34':
+  '@volar/language-core@2.4.35':
     dependencies:
-      '@volar/source-map': 2.4.34
+      '@volar/source-map': 2.4.35
 
-  '@volar/language-service@2.4.34(typescript-native-bridge@6.0.3-bridge.23.tsgo.7.0.2)':
+  '@volar/language-service@2.4.35(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2)':
     dependencies:
-      '@volar/language-core': 2.4.34
+      '@volar/language-core': 2.4.35
       vscode-languageserver-protocol: 3.18.7
       vscode-languageserver-textdocument: 1.0.16
       vscode-uri: 3.2.0
     optionalDependencies:
-      typescript: typescript-native-bridge@6.0.3-bridge.23.tsgo.7.0.2
+      typescript: typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2
 
-  '@volar/source-map@2.4.34': {}
+  '@volar/source-map@2.4.35': {}
 
-  '@volar/typescript@2.4.34(typescript-native-bridge@6.0.3-bridge.23.tsgo.7.0.2)':
+  '@volar/typescript@2.4.35(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2)':
     dependencies:
-      '@volar/language-core': 2.4.34
-      '@volar/language-service': 2.4.34(typescript-native-bridge@6.0.3-bridge.23.tsgo.7.0.2)
+      '@volar/language-core': 2.4.35
+      '@volar/language-service': 2.4.35(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2)
       path-browserify: 1.0.1
       vscode-uri: 3.2.0
     optionalDependencies:
-      typescript: typescript-native-bridge@6.0.3-bridge.23.tsgo.7.0.2
+      typescript: typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2
 
-  '@vue-macros/common@3.1.4(vue@3.5.48(typescript-native-bridge@6.0.3-bridge.23.tsgo.7.0.2))':
+  '@vue-macros/common@3.1.4(vue@3.5.48(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2))':
     dependencies:
       '@vue/compiler-sfc': 3.5.48
       ast-kit: 2.2.0
@@ -1797,7 +1998,7 @@ snapshots:
       magic-string-ast: 1.0.3
       unplugin-utils: 0.3.2
     optionalDependencies:
-      vue: 3.5.48(typescript-native-bridge@6.0.3-bridge.23.tsgo.7.0.2)
+      vue: 3.5.48(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2)
 
   '@vue/compiler-core@3.5.48':
     dependencies:
@@ -1844,12 +2045,13 @@ snapshots:
 
   '@vue/devtools-shared@8.2.1': {}
 
-  '@vue/language-core@3.4.3':
+  '@vue/language-core@3.4.4':
     dependencies:
-      '@volar/language-core': 2.4.34
+      '@volar/language-core': 2.4.35
       '@vue/compiler-dom': 3.5.48
       '@vue/shared': 3.5.48
       alien-signals: 3.2.1
+      entities: 7.0.1
       muggle-string: 0.4.1
       path-browserify: 1.0.1
       picomatch: 4.0.7
@@ -1878,29 +2080,29 @@ snapshots:
 
   '@vue/shared@3.5.48': {}
 
-  '@vue/tsconfig@0.9.1(typescript-native-bridge@6.0.3-bridge.23.tsgo.7.0.2)(vue@3.5.48(typescript-native-bridge@6.0.3-bridge.23.tsgo.7.0.2))':
+  '@vue/tsconfig@0.9.1(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2)(vue@3.5.48(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2))':
     optionalDependencies:
-      typescript: typescript-native-bridge@6.0.3-bridge.23.tsgo.7.0.2
-      vue: 3.5.48(typescript-native-bridge@6.0.3-bridge.23.tsgo.7.0.2)
+      typescript: typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2
+      vue: 3.5.48(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2)
 
-  '@vueuse/core@15.1.0(vue@3.5.48(typescript-native-bridge@6.0.3-bridge.23.tsgo.7.0.2))':
+  '@vueuse/core@15.1.0(vue@3.5.48(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2))':
     dependencies:
       '@types/web-bluetooth': 0.0.22
       '@vueuse/metadata': 15.1.0
-      '@vueuse/shared': 15.1.0(vue@3.5.48(typescript-native-bridge@6.0.3-bridge.23.tsgo.7.0.2))
-      vue: 3.5.48(typescript-native-bridge@6.0.3-bridge.23.tsgo.7.0.2)
+      '@vueuse/shared': 15.1.0(vue@3.5.48(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2))
+      vue: 3.5.48(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2)
 
   '@vueuse/metadata@15.1.0': {}
 
-  '@vueuse/router@15.1.0(vue-router@5.7.5(@vue/compiler-sfc@3.5.48)(esbuild@0.27.3)(rolldown@1.5.1)(vite@8.4.4(@types/node@24.19.5)(esbuild@0.27.3)(jiti@2.7.0)(sass@1.98.0)(yaml@2.9.0))(vue@3.5.48(typescript-native-bridge@6.0.3-bridge.23.tsgo.7.0.2)))(vue@3.5.48(typescript-native-bridge@6.0.3-bridge.23.tsgo.7.0.2))':
+  '@vueuse/router@15.1.0(vue-router@5.7.6(@vue/compiler-sfc@3.5.48)(esbuild@0.27.3)(rolldown@1.5.1)(vite@8.4.5(@types/node@24.19.5)(esbuild@0.27.3)(jiti@2.7.0)(sass@1.98.0)(yaml@2.9.0))(vue@3.5.48(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2)))(vue@3.5.48(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2))':
     dependencies:
-      '@vueuse/shared': 15.1.0(vue@3.5.48(typescript-native-bridge@6.0.3-bridge.23.tsgo.7.0.2))
-      vue: 3.5.48(typescript-native-bridge@6.0.3-bridge.23.tsgo.7.0.2)
-      vue-router: 5.7.5(@vue/compiler-sfc@3.5.48)(esbuild@0.27.3)(rolldown@1.5.1)(vite@8.4.4(@types/node@24.19.5)(esbuild@0.27.3)(jiti@2.7.0)(sass@1.98.0)(yaml@2.9.0))(vue@3.5.48(typescript-native-bridge@6.0.3-bridge.23.tsgo.7.0.2))
+      '@vueuse/shared': 15.1.0(vue@3.5.48(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2))
+      vue: 3.5.48(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2)
+      vue-router: 5.7.6(@vue/compiler-sfc@3.5.48)(esbuild@0.27.3)(rolldown@1.5.1)(vite@8.4.5(@types/node@24.19.5)(esbuild@0.27.3)(jiti@2.7.0)(sass@1.98.0)(yaml@2.9.0))(vue@3.5.48(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2))
 
-  '@vueuse/shared@15.1.0(vue@3.5.48(typescript-native-bridge@6.0.3-bridge.23.tsgo.7.0.2))':
+  '@vueuse/shared@15.1.0(vue@3.5.48(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2))':
     dependencies:
-      vue: 3.5.48(typescript-native-bridge@6.0.3-bridge.23.tsgo.7.0.2)
+      vue: 3.5.48(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2)
 
   acorn@8.16.0: {}
 
@@ -1925,7 +2127,27 @@ snapshots:
       '@babel/types': 8.0.6
       ast-kit: 3.0.0
 
+  balanced-match@1.0.2: {}
+
+  big-integer@1.6.52: {}
+
   birpc@2.9.0: {}
+
+  brace-expansion@1.1.22:
+    dependencies:
+      balanced-match: 1.0.2
+      concat-map: 0.0.1
+
+  broadcast-channel@3.7.0:
+    dependencies:
+      '@babel/runtime': 7.28.6
+      detect-node: 2.1.0
+      js-sha3: 0.8.0
+      microseconds: 0.2.0
+      nano-time: 1.0.0
+      oblivious-set: 1.0.0
+      rimraf: 3.0.2
+      unload: 2.2.0
 
   chai@6.3.0: {}
 
@@ -1938,6 +2160,8 @@ snapshots:
     dependencies:
       readdirp: 5.1.1
 
+  concat-map@0.0.1: {}
+
   confbox@0.1.8: {}
 
   confbox@0.3.2: {}
@@ -1945,6 +2169,8 @@ snapshots:
   csstype@3.2.4: {}
 
   detect-libc@2.1.2: {}
+
+  detect-node@2.1.0: {}
 
   enhanced-resolve@5.26.1:
     dependencies:
@@ -1999,8 +2225,19 @@ snapshots:
     optionalDependencies:
       picomatch: 4.0.7
 
+  fs.realpath@1.0.0: {}
+
   fsevents@2.3.3:
     optional: true
+
+  glob@7.2.3:
+    dependencies:
+      fs.realpath: 1.0.0
+      inflight: 1.0.6
+      inherits: 2.0.4
+      minimatch: 3.1.5
+      once: 1.4.0
+      path-is-absolute: 1.0.1
 
   graceful-fs@4.2.11: {}
 
@@ -2008,6 +2245,13 @@ snapshots:
 
   immutable@5.2.1:
     optional: true
+
+  inflight@1.0.6:
+    dependencies:
+      once: 1.4.0
+      wrappy: 1.0.2
+
+  inherits@2.0.4: {}
 
   is-extglob@2.1.1:
     optional: true
@@ -2018,6 +2262,10 @@ snapshots:
     optional: true
 
   jiti@2.7.0: {}
+
+  js-sha3@0.8.0: {}
+
+  js-tokens@4.0.0: {}
 
   lightningcss-android-arm64@1.33.0:
     optional: true
@@ -2080,6 +2328,10 @@ snapshots:
       pkg-types: 2.4.0
       quansync: 1.0.0
 
+  loose-envify@1.4.0:
+    dependencies:
+      js-tokens: 4.0.0
+
   magic-string-ast@1.0.3:
     dependencies:
       magic-string: 0.30.21
@@ -2092,6 +2344,17 @@ snapshots:
     dependencies:
       '@jridgewell/sourcemap-codec': 1.6.0
 
+  match-sorter@6.3.4:
+    dependencies:
+      '@babel/runtime': 7.28.6
+      remove-accents: 0.5.0
+
+  microseconds@0.2.0: {}
+
+  minimatch@3.1.5:
+    dependencies:
+      brace-expansion: 1.1.22
+
   mlly@1.8.2:
     dependencies:
       acorn: 8.16.0
@@ -2101,7 +2364,9 @@ snapshots:
 
   muggle-string@0.4.1: {}
 
-  muggle-string@1.0.6: {}
+  nano-time@1.0.0:
+    dependencies:
+      big-integer: 1.6.52
 
   nanoid@3.3.20: {}
 
@@ -2113,9 +2378,27 @@ snapshots:
 
   nostics@1.4.0: {}
 
+  oblivious-set@1.0.0: {}
+
   obug@3.0.0: {}
 
+  once@1.4.0:
+    dependencies:
+      wrappy: 1.0.2
+
+  openvue@1.2.0(vue@3.5.48(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2)):
+    dependencies:
+      '@openuxkit/styled': 1.0.0
+      '@openuxkit/styles': 1.1.0
+      '@openuxkit/utils': 1.0.1
+      '@openvue/core': 1.2.0(vue@3.5.48(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2))
+      '@openvue/icons': 1.2.0(vue@3.5.48(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2))
+    transitivePeerDependencies:
+      - vue
+
   path-browserify@1.0.1: {}
+
+  path-is-absolute@1.0.1: {}
 
   pathe@2.0.3: {}
 
@@ -2143,18 +2426,31 @@ snapshots:
       picocolors: 1.1.1
       source-map-js: 1.3.0
 
-  primevue@3.53.1(vue@3.5.48(typescript-native-bridge@6.0.3-bridge.23.tsgo.7.0.2)):
-    dependencies:
-      vue: 3.5.48(typescript-native-bridge@6.0.3-bridge.23.tsgo.7.0.2)
-
   quansync@0.2.11: {}
 
   quansync@1.0.0: {}
+
+  react-query@3.39.3(react@18.2.0):
+    dependencies:
+      '@babel/runtime': 7.28.6
+      broadcast-channel: 3.7.0
+      match-sorter: 6.3.4
+      react: 18.2.0
+
+  react@18.2.0:
+    dependencies:
+      loose-envify: 1.4.0
 
   readdirp@4.1.2:
     optional: true
 
   readdirp@5.1.1: {}
+
+  remove-accents@0.5.0: {}
+
+  rimraf@3.0.2:
+    dependencies:
+      glob: 7.2.3
 
   rolldown@1.5.1:
     dependencies:
@@ -2193,6 +2489,10 @@ snapshots:
 
   std-env@4.3.0: {}
 
+  tailwindcss-primeui@0.6.1(tailwindcss@4.3.5):
+    dependencies:
+      tailwindcss: 4.3.5
+
   tailwindcss@4.3.5: {}
 
   tapable@2.3.3: {}
@@ -2206,26 +2506,31 @@ snapshots:
       fdir: 6.5.0(picomatch@4.0.7)
       picomatch: 4.0.7
 
-  typescript-native-bridge@6.0.3-bridge.23.tsgo.7.0.2:
+  typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2:
     optionalDependencies:
-      '@typescript-native-bridge/darwin-arm64': 6.0.3-bridge.23.tsgo.7.0.2
-      '@typescript-native-bridge/darwin-x64': 6.0.3-bridge.23.tsgo.7.0.2
-      '@typescript-native-bridge/linux-arm': 6.0.3-bridge.23.tsgo.7.0.2
-      '@typescript-native-bridge/linux-arm64': 6.0.3-bridge.23.tsgo.7.0.2
-      '@typescript-native-bridge/linux-x64': 6.0.3-bridge.23.tsgo.7.0.2
-      '@typescript-native-bridge/win32-arm64': 6.0.3-bridge.23.tsgo.7.0.2
-      '@typescript-native-bridge/win32-x64': 6.0.3-bridge.23.tsgo.7.0.2
+      '@typescript-native-bridge/darwin-arm64': 6.0.3-tsgo.7.1.2.bridge.2
+      '@typescript-native-bridge/darwin-x64': 6.0.3-tsgo.7.1.2.bridge.2
+      '@typescript-native-bridge/linux-arm': 6.0.3-tsgo.7.1.2.bridge.2
+      '@typescript-native-bridge/linux-arm64': 6.0.3-tsgo.7.1.2.bridge.2
+      '@typescript-native-bridge/linux-x64': 6.0.3-tsgo.7.1.2.bridge.2
+      '@typescript-native-bridge/win32-arm64': 6.0.3-tsgo.7.1.2.bridge.2
+      '@typescript-native-bridge/win32-x64': 6.0.3-tsgo.7.1.2.bridge.2
 
   ufo@1.6.4: {}
 
   undici-types@7.24.6: {}
+
+  unload@2.2.0:
+    dependencies:
+      '@babel/runtime': 7.28.6
+      detect-node: 2.1.0
 
   unplugin-utils@0.3.2:
     dependencies:
       pathe: 2.0.3
       picomatch: 4.0.7
 
-  unplugin@3.7.0(esbuild@0.27.3)(rolldown@1.5.1)(vite@8.4.4(@types/node@24.19.5)(esbuild@0.27.3)(jiti@2.7.0)(sass@1.98.0)(yaml@2.9.0)):
+  unplugin@3.7.0(esbuild@0.27.3)(rolldown@1.5.1)(vite@8.4.5(@types/node@24.19.5)(esbuild@0.27.3)(jiti@2.7.0)(sass@1.98.0)(yaml@2.9.0)):
     dependencies:
       '@jridgewell/remapping': 2.3.5
       '@rolldown/pluginutils': 1.1.2
@@ -2234,9 +2539,9 @@ snapshots:
     optionalDependencies:
       esbuild: 0.27.3
       rolldown: 1.5.1
-      vite: 8.4.4(@types/node@24.19.5)(esbuild@0.27.3)(jiti@2.7.0)(sass@1.98.0)(yaml@2.9.0)
+      vite: 8.4.5(@types/node@24.19.5)(esbuild@0.27.3)(jiti@2.7.0)(sass@1.98.0)(yaml@2.9.0)
 
-  vite@8.4.4(@types/node@24.19.5)(esbuild@0.27.3)(jiti@2.7.0)(sass@1.98.0)(yaml@2.9.0):
+  vite@8.4.5(@types/node@24.19.5)(esbuild@0.27.3)(jiti@2.7.0)(sass@1.98.0)(yaml@2.9.0):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
@@ -2252,10 +2557,10 @@ snapshots:
       sass: 1.98.0
       yaml: 2.9.0
 
-  vitest@5.1.2(@types/node@24.19.5)(vite@8.4.4(@types/node@24.19.5)(esbuild@0.27.3)(jiti@2.7.0)(sass@1.98.0)(yaml@2.9.0)):
+  vitest@5.1.2(@types/node@24.19.5)(vite@8.4.5(@types/node@24.19.5)(esbuild@0.27.3)(jiti@2.7.0)(sass@1.98.0)(yaml@2.9.0)):
     dependencies:
       '@types/chai': 5.2.3
-      '@vitest/mocker': 5.1.2(vite@8.4.4(@types/node@24.19.5)(esbuild@0.27.3)(jiti@2.7.0)(sass@1.98.0)(yaml@2.9.0))
+      '@vitest/mocker': 5.1.2(vite@8.4.5(@types/node@24.19.5)(esbuild@0.27.3)(jiti@2.7.0)(sass@1.98.0)(yaml@2.9.0))
       chai: 6.3.0
       es-module-lexer: 2.3.2
       expect-type: 1.4.0
@@ -2266,7 +2571,7 @@ snapshots:
       tinybench: 6.2.5
       tinyexec: 1.3.1
       tinyglobby: 0.2.17
-      vite: 8.4.4(@types/node@24.19.5)(esbuild@0.27.3)(jiti@2.7.0)(sass@1.98.0)(yaml@2.9.0)
+      vite: 8.4.5(@types/node@24.19.5)(esbuild@0.27.3)(jiti@2.7.0)(sass@1.98.0)(yaml@2.9.0)
       why-is-node-running: 3.2.1
     optionalDependencies:
       '@types/node': 24.19.5
@@ -2286,17 +2591,33 @@ snapshots:
 
   vscode-uri@3.2.0: {}
 
-  vue-i18n@11.5.2(vue@3.5.48(typescript-native-bridge@6.0.3-bridge.23.tsgo.7.0.2)):
+  vue-demi@0.10.1(vue@3.5.48(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2)):
     dependencies:
-      '@intlify/core-base': 11.5.2
-      '@intlify/devtools-types': 11.5.2
-      '@intlify/shared': 11.5.2
-      '@vue/devtools-api': 6.6.4
-      vue: 3.5.48(typescript-native-bridge@6.0.3-bridge.23.tsgo.7.0.2)
+      vue: 3.5.48(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2)
 
-  vue-router@5.7.5(@vue/compiler-sfc@3.5.48)(esbuild@0.27.3)(rolldown@1.5.1)(vite@8.4.4(@types/node@24.19.5)(esbuild@0.27.3)(jiti@2.7.0)(sass@1.98.0)(yaml@2.9.0))(vue@3.5.48(typescript-native-bridge@6.0.3-bridge.23.tsgo.7.0.2)):
+  vue-i18n@11.5.3(vue@3.5.48(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2)):
     dependencies:
-      '@vue-macros/common': 3.1.4(vue@3.5.48(typescript-native-bridge@6.0.3-bridge.23.tsgo.7.0.2))
+      '@intlify/core-base': 11.5.3
+      '@intlify/devtools-types': 11.5.3
+      '@intlify/shared': 11.5.3
+      '@vue/devtools-api': 6.6.4
+      vue: 3.5.48(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2)
+
+  vue-query@1.26.0(react@18.2.0)(vue@3.5.48(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2)):
+    dependencies:
+      '@vue/devtools-api': 6.6.4
+      match-sorter: 6.3.4
+      react-query: 3.39.3(react@18.2.0)
+      vue: 3.5.48(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2)
+      vue-demi: 0.10.1(vue@3.5.48(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2))
+    transitivePeerDependencies:
+      - react
+      - react-dom
+      - react-native
+
+  vue-router@5.7.6(@vue/compiler-sfc@3.5.48)(esbuild@0.27.3)(rolldown@1.5.1)(vite@8.4.5(@types/node@24.19.5)(esbuild@0.27.3)(jiti@2.7.0)(sass@1.98.0)(yaml@2.9.0))(vue@3.5.48(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2)):
+    dependencies:
+      '@vue-macros/common': 3.1.4(vue@3.5.48(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2))
       '@vue/devtools-api': 8.2.1
       ast-walker-scope: 0.10.0
       chokidar: 6.0.0
@@ -2304,18 +2625,17 @@ snapshots:
       local-pkg: 2.0.0
       magic-string: 1.4.5
       mlly: 1.8.2
-      muggle-string: 1.0.6
       nostics: 1.4.0
       pathe: 2.0.3
       picomatch: 4.0.7
       scule: 1.3.0
       tinyglobby: 0.2.17
-      unplugin: 3.7.0(esbuild@0.27.3)(rolldown@1.5.1)(vite@8.4.4(@types/node@24.19.5)(esbuild@0.27.3)(jiti@2.7.0)(sass@1.98.0)(yaml@2.9.0))
+      unplugin: 3.7.0(esbuild@0.27.3)(rolldown@1.5.1)(vite@8.4.5(@types/node@24.19.5)(esbuild@0.27.3)(jiti@2.7.0)(sass@1.98.0)(yaml@2.9.0))
       unplugin-utils: 0.3.2
-      vue: 3.5.48(typescript-native-bridge@6.0.3-bridge.23.tsgo.7.0.2)
+      vue: 3.5.48(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2)
     optionalDependencies:
       '@vue/compiler-sfc': 3.5.48
-      vite: 8.4.4(@types/node@24.19.5)(esbuild@0.27.3)(jiti@2.7.0)(sass@1.98.0)(yaml@2.9.0)
+      vite: 8.4.5(@types/node@24.19.5)(esbuild@0.27.3)(jiti@2.7.0)(sass@1.98.0)(yaml@2.9.0)
     transitivePeerDependencies:
       - '@farmfe/core'
       - '@rsbuild/core'
@@ -2327,13 +2647,13 @@ snapshots:
       - unloader
       - webpack
 
-  vue-tsc@3.4.3(typescript-native-bridge@6.0.3-bridge.23.tsgo.7.0.2):
+  vue-tsc@3.4.4(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2):
     dependencies:
-      '@volar/typescript': 2.4.34(typescript-native-bridge@6.0.3-bridge.23.tsgo.7.0.2)
-      '@vue/language-core': 3.4.3
-      typescript: typescript-native-bridge@6.0.3-bridge.23.tsgo.7.0.2
+      '@volar/typescript': 2.4.35(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2)
+      '@vue/language-core': 3.4.4
+      typescript: typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2
 
-  vue@3.5.48(typescript-native-bridge@6.0.3-bridge.23.tsgo.7.0.2):
+  vue@3.5.48(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2):
     dependencies:
       '@vue/compiler-dom': 3.5.48
       '@vue/compiler-sfc': 3.5.48
@@ -2341,11 +2661,13 @@ snapshots:
       '@vue/server-renderer': 3.5.48
       '@vue/shared': 3.5.48
     optionalDependencies:
-      typescript: typescript-native-bridge@6.0.3-bridge.23.tsgo.7.0.2
+      typescript: typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2
 
   webpack-virtual-modules@0.6.2: {}
 
   why-is-node-running@3.2.1: {}
+
+  wrappy@1.0.2: {}
 
   yaml@2.9.0:
     optional: true

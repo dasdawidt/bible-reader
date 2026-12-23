@@ -1,18 +1,18 @@
 <script setup lang="ts">
-import Accordion from 'primevue/accordion';
-import AccordionTab from 'primevue/accordiontab';
-import Avatar from 'primevue/avatar';
-import Button from 'primevue/button';
-import Dialog from 'primevue/dialog';
-import Divider from 'primevue/divider';
-import Listbox from 'primevue/listbox';
+import Accordion from 'openvue/accordion';
+import AccordionTab from 'openvue/accordiontab';
+import Avatar from 'openvue/avatar';
+import Button from 'openvue/button';
+import Dialog from 'openvue/dialog';
+import Divider from 'openvue/divider';
+import Listbox from 'openvue/listbox';
 import { computed, ref } from 'vue';
+import { LISTBOX_SCROLL_HEIGHT } from '@/constants';
 import { formatPassages, getBook, toPassageVerseList } from '@/logic/util/BibleUtils';
 import { useOnMobile } from '@/logic/util/MobileDetection';
 import type { BookType } from '@/types/bible/bookType';
 import type { Translation } from '@/types/bible/translation';
 import type { Passage } from '@/types/plans/passage';
-import ScrollContainer from '../containment/ScrollContainer.vue';
 import DialogueSelectButton from './DialogSelectButton.vue';
 
 const props = defineProps<{
@@ -97,38 +97,37 @@ function confirm() {
                 </Accordion>
             </div>
         </template>
-        <ScrollContainer class="max-h-bottom-sheet">
-            <Listbox
-                v-model="pendingSelectedPassages"
-                :options="chapters"
-                option-group-label="chapter"
-                option-group-children="passages"
-                class="w-full"
-                multiple
-                :meta-key-selection="false"
-                :pt="{
-                    itemGroup: { class: 'bg-transparent' },
-                    content: { class: 'overflow-hidden' },
-                }"
-            >
-                <template #optiongroup="slotProps">
-                    <Divider :id="`verse-dialogue-chapter-${slotProps.option?.chapter}`">
-                        <span class="text-xl font-bold">
-                            {{ getBook(translation, book)?.name }}
-                            {{ slotProps.option?.chapter }}
-                        </span>
-                    </Divider>
-                </template>
-                <template #option="slotProps">
-                    <div class="flex align-items-center">
-                        <div class="w-8 shrink-0 opacity-50">
-                            {{ slotProps.option?.verse }}
-                        </div>
-                        <div>{{ slotProps.option?.text }}</div>
+        <Listbox
+            v-model="pendingSelectedPassages"
+            :options="chapters"
+            :scroll-height="LISTBOX_SCROLL_HEIGHT"
+            option-group-label="chapter"
+            option-group-children="passages"
+            class="w-full"
+            multiple
+            :meta-key-selection="false"
+            :pt="{
+                itemGroup: { class: 'bg-transparent' },
+                content: { class: 'overflow-hidden' },
+            }"
+        >
+            <template #optiongroup="slotProps">
+                <Divider :id="`verse-dialogue-chapter-${slotProps.option?.chapter}`">
+                    <span class="text-xl font-bold">
+                        {{ getBook(translation, book)?.name }}
+                        {{ slotProps.option?.chapter }}
+                    </span>
+                </Divider>
+            </template>
+            <template #option="slotProps">
+                <div class="flex align-items-center">
+                    <div class="w-8 shrink-0 opacity-50">
+                        {{ slotProps.option?.verse }}
                     </div>
-                </template>
-            </Listbox>
-        </ScrollContainer>
+                    <div>{{ slotProps.option?.text }}</div>
+                </div>
+            </template>
+        </Listbox>
         <template #footer>
             <div class="flex align-items-center gap-2 mt-4">
                 <Button label="Cancel" @click="abort" severity="secondary" text class="w-full" />

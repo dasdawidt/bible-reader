@@ -1,13 +1,13 @@
 <script setup lang="ts">
-import Button from 'primevue/button';
-import Dialog from 'primevue/dialog';
-import Listbox from 'primevue/listbox';
+import Button from 'openvue/button';
+import Dialog from 'openvue/dialog';
+import Listbox from 'openvue/listbox';
 import { computed, ref } from 'vue';
+import { LISTBOX_SCROLL_HEIGHT } from '@/constants';
 import { useOnMobile } from '@/logic/util/MobileDetection';
 import type { Book } from '@/types/bible/book';
 import type { BookType } from '@/types/bible/bookType';
 import { BookTypeOldTestament } from '@/types/bible/bookTypeOldTestament';
-import ScrollContainer from '../containment/ScrollContainer.vue';
 import DialogSelectButton from './DialogSelectButton.vue';
 
 const props = defineProps<{
@@ -71,35 +71,33 @@ const disabled = computed(() => props.books == null);
         class="w-full max-w-container"
         @show="scrollToSelection"
     >
-        <ScrollContainer class="max-h-bottom-sheet mt-1" pt:content:class="py-6">
-            <Listbox
-                v-model="book"
-                :options="groupedBooks"
-                option-label="name"
-                option-group-children="books"
-                option-group-label="name"
-                class="w-full h-min"
-                pt:item-group:class="bg-transparent"
-                @change="visible = false"
-            >
-                <template #option="{ option }">
-                    <div
-                        class="flex align-items-center gap-2"
-                        :ref="(el) => options.set(option.type, el as HTMLDivElement)"
-                    >
-                        <div class="w-16 shrink-0 opacity-40 overflow-hidden text-ellipsis font-medium">
-                            {{ option.abbreviation?.toUpperCase() }}
-                        </div>
-                        <div>{{ option.name }}</div>
+        <Listbox
+            v-model="book"
+            :options="groupedBooks"
+            :scroll-height="LISTBOX_SCROLL_HEIGHT"
+            option-label="name"
+            option-group-children="books"
+            option-group-label="name"
+            pt:item-group:class="bg-transparent"
+            @change="visible = false"
+        >
+            <template #option="{ option }">
+                <div
+                    class="flex align-items-center gap-2"
+                    :ref="(el) => options.set(option.type, el as HTMLDivElement)"
+                >
+                    <div class="w-16 shrink-0 opacity-40 overflow-hidden text-ellipsis font-medium">
+                        {{ option.abbreviation?.toUpperCase() }}
                     </div>
-                </template>
-                <template #optiongroup="{ option }">
-                    <div class="flex flex-col gap-3">
-                        <span>{{ $t(option.messageCode) }}</span>
-                    </div>
-                </template>
-            </Listbox>
-        </ScrollContainer>
+                    <div>{{ option.name }}</div>
+                </div>
+            </template>
+            <template #optiongroup="{ option }">
+                <div class="flex flex-col gap-3">
+                    <span>{{ $t(option.messageCode) }}</span>
+                </div>
+            </template>
+        </Listbox>
         <template #footer>
             <Button :label="$t('prompts.cancel')" @click="visible = false" severity="secondary" text class="w-full" />
         </template>

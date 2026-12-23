@@ -1,7 +1,8 @@
-@layer primevue, theme, base, components, utilities;
+@import "tailwindcss";
+@import "tailwindcss-primeui";
+@import "@/assets/fonts/inter/index.css";
 
-@import "tailwindcss/theme.css" layer(theme);
-@import "tailwindcss/utilities.css" layer(utilities);
+@custom-variant dark (&:where(.dark, .dark *));
 
 @theme {
     --container-container: 800px;
@@ -14,7 +15,17 @@
 
 :root {
     font-size: 14px;
+    --default-font-family: "Inter", sans-serif;
+    --default-font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    --default-font-variation-settings: normal;
     -webkit-tap-highlight-color: transparent;
+}
+
+html {
+    background-color: var(--p-surface-0);
+    &.dark {
+        background-color: var(--p-surface-950);
+    }
 }
 
 body {
@@ -24,4 +35,9 @@ body {
 :focus:not(:focus-visible) {
     outline: 0;
     box-shadow: none;
+}
+
+.p-divider.p-divider-horizontal:before {
+    border-top-width: 1px;
+    border-top-style: solid;
 }

@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import Toast, { type ToastPassThroughOptions } from 'primevue/toast';
+import Toast, { type ToastPassThroughOptions } from 'openvue/toast';
 
 const passThrough: ToastPassThroughOptions = {
     root: {
@@ -12,14 +12,9 @@ const passThrough: ToastPassThroughOptions = {
             pointerEvents: 'none',
         },
     },
-    container: {
-        style: {
-            pointerEvents: 'auto',
-        },
-    },
 };
 </script>
 
 <template>
-    <Toast position="bottom-right" :pt="passThrough" />
+    <Toast position="bottom-right" class="pointer-events-auto" :pt="passThrough" />
 </template>

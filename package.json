@@ -14,24 +14,27 @@
     },
     "dependencies": {
         "@mdi/js": "^7.4.47",
+        "@openvue/themes": "^1.2.0",
         "@tailwindcss/vite": "^4.3.5",
         "@vueuse/core": "^15.1.0",
         "@vueuse/router": "^15.1.0",
-        "primevue": "^3.53.1",
+        "openvue": "^1.2.0",
         "tailwindcss": "^4.3.5",
-        "vue": "^3.5.48",
-        "vue-i18n": "^11.5.2",
-        "vue-router": "^5.7.5"
+        "tailwindcss-primeui": "^0.6.1",
+        "vue": "^3.5.46",
+        "vue-i18n": "^11.5.3",
+        "vue-query": "^1.26.0",
+        "vue-router": "^5.7.6"
     },
     "devDependencies": {
-        "@biomejs/biome": "^2.6.11",
-        "@types/node": "^24.19.5",
-        "@vitejs/plugin-vue": "^6.1.2",
+        "@biomejs/biome": "^2.6.12",
+        "@types/node": "^24.19.4",
+        "@vitejs/plugin-vue": "^6.0.11",
         "@vue/tsconfig": "^0.9.1",
         "typescript": "^6.0.3",
-        "vite": "^8.4.4",
+        "vite": "^8.4.5",
         "vitest": "^5.1.2",
-        "vue-tsc": "^3.4.3"
+        "vue-tsc": "^3.4.4"
     },
     "engines": {
         "node": "~24",
@@ -39,7 +42,7 @@
     },
     "pnpm": {
         "overrides": {
-            "typescript": "npm:typescript-native-bridge@v6.0.3-bridge.23.tsgo.7.0.2"
+            "typescript": "npm:typescript-native-bridge@v6.0.3-tsgo.7.1.2.bridge.2"
         }
     },
     "packageManager": "pnpm@10.34.5+sha512.a4ee05f2f73658255bd6a89859c065a45c28a57daefae2c893a168ee2b73168c37b91e83e57ea67654ad03f03031746430e8bce38e362e042605fb8abc80192e"

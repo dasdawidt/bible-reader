@@ -1,6 +1,7 @@
-import PrimeVue from 'primevue/config';
-import ToastService from 'primevue/toastservice';
+import OpenVue from 'openvue/config';
+import ToastService from 'openvue/toastservice';
 import { createApp } from 'vue';
+import CustomTheme from '@/assets/themes/custom.js';
 import App from './App.vue';
 import I18nPlugin from './plugins/I18nPlugin';
 import SettingsPlugin from './plugins/SettingsPlugin';
@@ -15,7 +16,17 @@ createApp(App)
     .use(Router)
     .use(SettingsPlugin)
     .use(ThemePlugin)
-    .use(PrimeVue, {
+    .use(OpenVue, {
         ripple: true,
+        theme: {
+            preset: CustomTheme,
+            options: {
+                darkModeSelector: '.dark',
+                cssLayer: {
+                    name: 'openvue',
+                    order: 'theme, base, openvue',
+                },
+            },
+        },
     })
     .mount('#app');
