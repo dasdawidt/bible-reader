@@ -1,11 +1,11 @@
 <script setup lang="ts">
-import Button from 'primevue/button';
-import Dialog from 'primevue/dialog';
-import Listbox from 'primevue/listbox';
+import Button from 'openvue/button';
+import Dialog from 'openvue/dialog';
+import Listbox from 'openvue/listbox';
 import { computed, ref } from 'vue';
+import { LISTBOX_SCROLL_HEIGHT } from '@/constants';
 import { useOnMobile } from '@/logic/util/MobileDetection';
 import type { Chapter } from '@/types/bible/chapter';
-import ScrollContainer from '../containment/ScrollContainer.vue';
 import DialogSelectButton from './DialogSelectButton.vue';
 
 const props = defineProps<{
@@ -53,24 +53,25 @@ const disabled = computed(() => props.chapters == null);
         dismissable-mask
         :header="$t('prompts.select_chapter')"
         :position="isOnMobile ? 'bottom' : 'top'"
-        class="w-full max-w-container"
+        class="w-full max-w-container h-"
         @show="scrollToSelection"
     >
-        <ScrollContainer class="max-h-bottom-sheet" pt:content:class="py-6">
-            <Listbox v-model="chapter" :options="chapters" class="w-full" @change="visible = false">
-                <template #option="{ option }">
-                    <div
-                        class="flex align-items-center"
-                        :ref="(el) => options.set(option.number, el as HTMLDivElement)"
-                    >
-                        <div>
-                            {{ bookName ?? $t('prompts.select_chapter') }}
-                            {{ option.number }}
-                        </div>
+        <Listbox
+            v-model="chapter"
+            :options="chapters"
+            :scroll-height="LISTBOX_SCROLL_HEIGHT"
+            class="w-full"
+            @change="visible = false"
+        >
+            <template #option="{ option }">
+                <div class="flex align-items-center" :ref="(el) => options.set(option.number, el as HTMLDivElement)">
+                    <div>
+                        {{ bookName ?? $t('prompts.select_chapter') }}
+                        {{ option.number }}
                     </div>
-                </template>
-            </Listbox>
-        </ScrollContainer>
+                </div>
+            </template>
+        </Listbox>
         <template #footer>
             <Button :label="$t('prompts.cancel')" @click="visible = false" severity="secondary" text class="w-full" />
         </template>

@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import { mdiCog } from '@mdi/js';
 import { useWindowSize } from '@vueuse/core';
-import Button from 'primevue/button';
-import Dialog from 'primevue/dialog';
+import Button from 'openvue/button';
+import Dialog from 'openvue/dialog';
 import { computed, ref } from 'vue';
 import { useI18n } from 'vue-i18n';
 import MdiIcon from '@/components/icons/MdiIcon.vue';
@@ -48,7 +48,7 @@ const buildDate = import.meta.env.BUILD_DATE;
                 <ThemeSwitcher :condensed="condensed" />
                 <LocaleSwitcher :condensed="condensed" />
             </div>
-            <div class="w-full text-center text-sm uppercase opacity-5 p-4">Build {{ buildDate }}</div>
+            <div class="w-full text-center text-sm uppercase opacity-10 p-4">Build {{ buildDate }}</div>
         </template>
         <template #footer>
             <Button :label="t('prompts.close')" @click="visible = false" severity="secondary" text class="w-full" />
