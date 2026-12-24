@@ -3,7 +3,7 @@ import { definePreset } from '@openvue/themes';
 import Aura from '@openvue/themes/aura';
 
 // Theme designer share link:
-// https://openvue.dev/designer#theme=v1.g.H4sIAAAAAAAAA9VUTYvbMBD9K8v0Koxl-ftWFloKhR5aaEspRbYkR6wlGVkOm4b89yIpyeZjQ_bak_2e3hvNjDTagqaKQwuPy-yMevi24ooDgo7Onn2_WAoImBQC2i3MXFHtZO__hbHqg-Qj82CijEk9_IAW0qQhVWG5AnSgfwa6zPbsrK4sVY3JK5a8rGtP7xCMw4UJJ2lD6ldMh1g775Kz874Vp4zbkwgnGT3gJH7ThOAzxu9rJieNvuF8qfWo_GjNMt2X7xBoupYDPUSXjqu37DIvneJ6-Uw7Pr5pm96Mxn7tw7m2WxjlsAotmRcraB-4IoUW3olGUNEBApxGTEQuSkCQRcwLXnG_TiJmmBXM4zzipqeECkBQRFx2VVangKCMOO-KoiSAoIqYVDkuMCCoI8Yia0gFCJo9xrjOAo75pSStcOZ7MFmpqN341HujnaWze_RVQgvbfVlJuvNKx59Dsf3lcplGgVlzO9IQauYj74O6o_3TYM2i2amliI7JTN50V6cMo-MdlT8fRu3Tf30eoYreqMlort0cSl6ci9faGhNaKnujv-hx810yt4IWsqQ6ew2u13F9vPNx9i8l5DCusY9ST4vzfQ7TRxm7NbVhKpwZhpFf53kqP4b35WnH9S3F2cT56JYrs-YM2l-_g1fIUIEw2v2Z5V__suJ8egYUKUGVHDfQwiftuH1YUwu73T9sHJ3AmgUAAA
+// https://openvue.dev/designer#theme=v1.g.H4sIAAAAAAAAA9VUy4rbMBT9leF2K4xl-b0rAy2FQhcttKWUIluSI8aSjCyHSUP-vUhK0rymmW1X8Tk65-o-crUFTRWHFh6X2Rn18GXFFQcEHZ09-3axFBAwKQS0W5i5otrJ3n8LY9U7yUfmwUQZk3r4Bi2kSUOqwnIF6EB_D3SZ7dlZXVmqGpMblrysa0_vEIzDhQknaUPqG6ZDrJ13ydl534pTxu1JhJOMHnASf9OE4DPG32smJ41-wfm31qPyvTXLdF--Q6DpWg70EF06rl5zy7x0iuvlI-34-KprejMa-7kPc223MMphFVoyL1bQPnBFCi28EY2gogMEOI2YiFyUgCCLmBe84v6cRMwwK5jHecRNTwkVgKCIuOyqrE4BQRlx3hVFSQBBFTGpclxgQFBHjEXWkAoQNHuMcZ0FHPNLSVrhzPdgslJRu_Gp90Y7S2f36KuEFrb7spJ055WOP4di-8vjMo0Cs-Z2pCHUzEfeB3VH-6fBmkWzU0sRHZOZvOmuThlGxzsqPx9G7dN_Pg8_BK7_0bpmX23Qqslort0c5Itz8f9vjQkBZG_0Jz1uvkrmVtBCllRnz8b1Oa6PyxEfiUsJOex1bLjU0-J8jmFNKWMvrXdYH2eGYeTXeZ7Kj-HPWnFDcbaaPrrlyqw5g_bHz-AVMlQgjHa_ZvnbP8E4n54BRUpQJccNtPBBO24f1tTCbvcH6lBWCcMFAAA
 const overrides = {
     semantic: {
         formField: {
@@ -83,6 +83,9 @@ const overrides = {
                     '800': '#1f2937',
                     '900': '#111827',
                     '950': '#030712',
+                },
+                content: {
+                    background: '{surface.950}',
                 },
             },
         },
