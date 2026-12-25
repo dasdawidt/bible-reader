@@ -1,6 +1,6 @@
-@import "tailwindcss";
-@import "tailwindcss-primeui";
-@import "@/assets/fonts/inter/index.css";
+@import 'tailwindcss';
+@import 'tailwindcss-primeui';
+@import '@/assets/fonts/inter/index.css';
 
 @custom-variant dark (&:where(.dark, .dark *));
 
@@ -15,8 +15,15 @@
 
 :root {
     font-size: 14px;
-    --default-font-family: "Inter", sans-serif;
-    --default-font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    --default-font-family: 'Inter', sans-serif;
+    /* biome-ignore format: readability is better in list form */
+    --default-font-feature-settings:
+        "cv02", /* Open four */
+        "cv03", /* Open six */
+        "cv04", /* Open nine */
+        "cv06", /* Simplified u */
+        "cv11", /* Single-story a */
+        "ss03"; /* Round quotes & comma */
     --default-font-variation-settings: normal;
     -webkit-tap-highlight-color: transparent;
 }
