@@ -1,6 +1,6 @@
-@import "tailwindcss";
-@import "tailwindcss-primeui";
-@import "@/assets/fonts/inter/index.css";
+@import 'tailwindcss';
+@import 'tailwindcss-primeui';
+@import '@/assets/fonts/inter/index.css';
 
 @custom-variant dark (&:where(.dark, .dark *));
 
@@ -15,7 +15,8 @@
 
 :root {
     font-size: 14px;
-    --default-font-family: "Inter", sans-serif;
+    --default-font-family: 'Inter', sans-serif;
+    /* biome-ignore format: readability is better in list form */
     --default-font-feature-settings:
         "cv02", /* Open four */
         "cv03", /* Open six */

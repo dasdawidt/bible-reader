@@ -35,6 +35,9 @@
     "css": {
         "parser": {
             "tailwindDirectives": true
+        },
+        "formatter": {
+            "quoteStyle": "single"
         }
     },
     "linter": {
