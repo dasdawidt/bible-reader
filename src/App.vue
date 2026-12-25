@@ -7,7 +7,7 @@ const { locale } = useI18n();
 
 <template>
     <Snackbar class="print:hidden" :lang="locale" />
-    <div class="w-full h-dvh print:contents">
+    <div class="w-full h-dvh print:contents scrollbar-gutter-stable overflow-auto">
         <main class="max-w-container m-auto" :lang="locale">
             <RouterView />
         </main>
