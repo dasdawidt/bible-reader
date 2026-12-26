@@ -78,7 +78,7 @@ function selectCommand(originalEvent: Event, item: MenuItem) {
             </template>
         </Menu>
         <template #footer>
-            <Button class="w-full" :label="$t('prompts.cancel')" @click="visible = false" severity="secondary" text />
+            <Button :label="$t('prompts.cancel')" @click="visible = false" severity="secondary" text fluid />
         </template>
     </Dialog>
 </template>
