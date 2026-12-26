@@ -103,7 +103,7 @@ function confirm() {
             :scroll-height="LISTBOX_SCROLL_HEIGHT"
             option-group-label="chapter"
             option-group-children="passages"
-            class="w-full"
+            fluid
             multiple
             :meta-key-selection="false"
             :pt="{
@@ -130,13 +130,13 @@ function confirm() {
         </Listbox>
         <template #footer>
             <div class="flex align-items-center gap-2 mt-4">
-                <Button label="Cancel" @click="abort" severity="secondary" text class="w-full" />
+                <Button label="Cancel" @click="abort" severity="secondary" text fluid />
                 <Button
                     label="Ok"
                     @click="confirm"
                     severity="primary"
                     text
-                    class="w-full"
+                    fluid
                     :disabled="pendingSelectedPassages === passages"
                 />
             </div>

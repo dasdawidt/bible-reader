@@ -64,11 +64,11 @@ const disabled = computed(() => props.books == null);
         v-model:visible="visible"
         :closable="false"
         :draggable="false"
-        modal
-        dismissable-mask
         :header="$t('prompts.select_book')"
         :position="isOnMobile ? 'bottom' : 'top'"
         class="w-full max-w-container"
+        modal
+        dismissable-mask
         @show="scrollToSelection"
     >
         <Listbox
@@ -79,6 +79,7 @@ const disabled = computed(() => props.books == null);
             option-group-children="books"
             option-group-label="name"
             pt:item-group:class="bg-transparent"
+            fluid
             @change="visible = false"
         >
             <template #option="{ option }">
@@ -99,7 +100,7 @@ const disabled = computed(() => props.books == null);
             </template>
         </Listbox>
         <template #footer>
-            <Button :label="$t('prompts.cancel')" @click="visible = false" severity="secondary" text class="w-full" />
+            <Button :label="$t('prompts.cancel')" @click="visible = false" severity="secondary" text fluid />
         </template>
     </Dialog>
 </template>

@@ -51,7 +51,7 @@ const buildDate = import.meta.env.BUILD_DATE;
             <div class="w-full text-center text-sm uppercase opacity-10 p-4">Build {{ buildDate }}</div>
         </template>
         <template #footer>
-            <Button :label="t('prompts.close')" @click="visible = false" severity="secondary" text class="w-full" />
+            <Button :label="t('prompts.close')" @click="visible = false" severity="secondary" text fluid />
         </template>
     </Dialog>
 </template>
