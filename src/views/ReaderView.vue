@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { useBrowserLocation, useTitle } from '@vueuse/core';
 import Divider from 'openvue/divider';
-import { computed, nextTick, ref, watch, watchEffect } from 'vue';
+import { computed, nextTick, onMounted, ref, watch, watchEffect } from 'vue';
 import { useI18n } from 'vue-i18n';
 import { useRoute, useRouter } from 'vue-router';
 import Footer from '@/components/display/Footer.vue';
@@ -13,6 +13,7 @@ import { findTranslation, formatPassages, getBook, getChapter } from '@/logic/ut
 import { bookTypeToString, stringToBookType } from '@/logic/util/BookTypeUtils';
 import { formatPassageOptionsFromI18n } from '@/logic/util/I18nUtils';
 import { fromQuery } from '@/logic/util/QueryUtils';
+import { lastBook, lastChapter, lastTranslation } from '@/logic/util/HistoryUtils';
 
 const TRANSLATION_QUERY_KEY = 't';
 const BOOK_QUERY_KEY = 'b';
@@ -24,9 +25,17 @@ const route = useRoute();
 const router = useRouter();
 const browserLocation = useBrowserLocation();
 
-const allParamsPresent = [TRANSLATION_QUERY_KEY, BOOK_QUERY_KEY, CHAPTER_QUERY_KEY].every((v) =>
-    Object.keys(route.query).includes(v),
-);
+const queryParams = [TRANSLATION_QUERY_KEY, BOOK_QUERY_KEY, CHAPTER_QUERY_KEY];
+const anyParamPresent = queryParams.some((v) => Object.keys(route.query).includes(v));
+const allParamsPresent = queryParams.every((v) => Object.keys(route.query).includes(v));
+
+if (!anyParamPresent) {
+    await router.push({ ...route, query: {
+        [TRANSLATION_QUERY_KEY]: lastTranslation.value?.toLowerCase(),
+        [BOOK_QUERY_KEY]: bookTypeToString(lastBook.value)?.toLowerCase(),
+        [CHAPTER_QUERY_KEY]: lastChapter.value,
+    }});
+}
 
 const { translationList, loading: translationListLoading } = useTranslationList();
 const selectedTranslation = fromQuery(
@@ -88,8 +97,9 @@ function scrollToVerse(number: number) {
 
 watch(
     () => ({
-        chapter: selectedChapter.value,
         translation: selectedTranslation.value,
+        book: selectedBook.value,
+        chapter: selectedChapter.value,
     }),
     (current, previous) => {
         // When a chapter was selected without one having been selected before, hide the navigation.
@@ -99,6 +109,11 @@ watch(
         // Remove highlight when chapter was changed.
         if (current.chapter !== previous.chapter && current.translation === previous.translation) {
             removeHighlight();
+        }
+        if (current.translation !== undefined && current.book !== undefined && current.chapter !== undefined) {
+            lastTranslation.value = current.translation.id;
+            lastBook.value = current.book.type;
+            lastChapter.value = current.chapter.number;
         }
     },
 );
